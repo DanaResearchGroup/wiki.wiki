@@ -1,0 +1,48 @@
+#### [[Home|Home]]
+
+### Group Guide
+- [[Welcome|Welcome]]
+- [[Culture and Values|culture]]
+- [[Roles in the group|roles]]
+- [[Conferences|conferences]]
+- [[Meeting records|Meeting records]]
+
+### Tools
+- Languages
+  - [[Python|python]]
+  - [[bash|bash]]
+  - [[git|git]]
+- [[Servers|Servers]]
+  - [[Atlas|Atlas]]
+  - [[Zeus|Zeus]]
+- [[Remote Access to Group Computers]]
+- Software
+  - [[Software Engineering|software-engineering]]
+  - [[Routine software management|Routine-Software-Management]]
+  - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
+  - [[Desktop software applications for research and writing|desktop-software]]
+- Chemistry
+  - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
+- [[Resources|resources]]
+- [[Random tips|tips]]
+
+### Theory
+- [[Quantum Mechanics|QM]]
+- [[Statistical Mechanics|Statmech]]
+- [[Job Types|job types]]
+- [[Methods and Levels of Theory|Methods and Levels of Theory]]
+- [[Electronic structure software|ESS]]
+- [[Kinetic modeling|kinetic-modeling]]
+- [[Pressure dependence|PDep]]
+
+### How-to's
+- [[Installations|installations]]
+
+### Dissemination
+- [[Writing|writing]]
+- [[Journals|journals]]
+- [[Conferences|conferences]]
+
+### Check lists
+- [[Entering|entering]]
+- [[Departing|departing]]
