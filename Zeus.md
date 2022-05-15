@@ -1,0 +1,24 @@
+# Zeus Server
+
+# directions to request an account for new users:
+
+1. HPC Account request form https://reg-hpc.technion.ac.il/
+
+2. Detailed information on the cluster  https://cis.technion.ac.il/en/hpc-cluster/
+
+3. New users should specify Budget owner Alon Grinberg-Dana alon@technion.ac.il.
+
+4. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program.   
+
+# Gaussian
+* In order to execute Gaussian, the following command should be added to the submit script:
+
+  `source /usr/local/g09/setup.sh`
+
+* Each compute node contains 80 cores and 378 GB RAM, and the available queues:
+zeus_all_q (24 h), zeus_long_q (72 h), zeus_short_q (3 h).
+
+* One can work on GPUs (2 GPU nodes are available for public usage), the queue is  gpu_v100_q.
+Each GPU node contains 40 cores, 4 Tesla V100 graphical cards, and 378 GB RAM.
+
+ 
