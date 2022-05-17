@@ -1,3 +1,5 @@
+## Journals
+
 This is a list of journals that are interesting/relevant for our group. Feel free to extend the list with additional relevant information. (IFs updated for 2020 data)
 
 - [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF: 1.462
@@ -35,3 +37,10 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 - [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF: 14.136
 
 
+## Open Access
+
+We try to publish in an open access format as much as possible (sometimes it's required by sponsors).
+
+Note that the Technion has agreements on [discounts](https://library.technion.ac.il/oa-discounts/) for publishing in Open Access.
+
+When publishing in open access is not possible, or when a faster track to publication is desired, we can use services such as [ChemRxiv](https://chemrxiv.org/). Papers can be uploaded after they are sent to a Journal, before being accepted.
