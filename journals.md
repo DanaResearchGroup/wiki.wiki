@@ -36,6 +36,8 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF: 14.136
 
+- [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion
+
 
 ## Open Access
 
