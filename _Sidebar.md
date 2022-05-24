@@ -37,6 +37,7 @@
 
 ### How-to's
 - [[Installations|installations]]
+- [[Cantera Update|Cantera Update]]
 
 ### Dissemination
 - [[Writing|writing]]
