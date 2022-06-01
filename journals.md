@@ -12,6 +12,8 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Physical Chemistry Chemical Physics (PCCP)](https://www.rsc.org/journals-books-databases/about-journals/pccp/): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 3.676
 
+- [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641): Bridging the gap between chemistry and physics. IF: 3.102
+
 - [RSC Advances](https://pubs.rsc.org/en/journals/journalissues/ra#!issues): Advances in chemistry. IF: 3.361
 
 - [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): Enhancing understanding and efficiency of reactions. IF: 4.239
