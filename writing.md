@@ -1,6 +1,6 @@
 # How to not write bad?
 
-Practical tips for scientific writing from the ["Molecular Podcasting"](https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT) podcast by Darren Lipomi.
+Below are some practical tips for scientific writing from the ["Molecular Podcasting"](https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT) podcast by Darren Lipomi.
 
 
 <strong>What is a paper?</strong>
