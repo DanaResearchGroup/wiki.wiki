@@ -77,17 +77,3 @@ Here are the typical kinds of information found in most abstracts:
 
 (sources: [wisc](https://writing.wisc.edu/handbook/assignments/writing-an-abstract-for-your-research-paper/), [scribbr](https://www.scribbr.com/dissertation/abstract/))
 
-
-# Graphics
-
-## Colors
-
-Color Brewer: https://colorbrewer2.org/
-
-How to pick the least wrong colors: https://matthewstrom.com/writing/how-to-pick-the-least-wrong-colors/
-
-## Molecules:
-
-RMG: https://rmg.mit.edu/molecule_search
-
-SMILES Drawer: https://smilesdrawer.surge.sh/playground.html
