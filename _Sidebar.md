@@ -43,6 +43,7 @@
 - [[Writing|writing]]
 - [[Journals|journals]]
 - [[Conferences|conferences]]
+- [[Graphics|graphics]]
 
 ### Check lists
 - [[Entering|entering]]
