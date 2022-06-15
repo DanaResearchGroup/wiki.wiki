@@ -44,6 +44,7 @@
 - [[Journals|journals]]
 - [[Conferences|conferences]]
 - [[Graphics|graphics]]
+- [[Posters|posters]]
 
 ### Check lists
 - [[Entering|entering]]
