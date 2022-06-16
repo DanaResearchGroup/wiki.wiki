@@ -36,4 +36,4 @@ To see a list of all screen sessions, type:
 
 `screen -ls`
 
-There are additional advanced commands (e.g., open several split-screen processes within a single terminal), you can find a more advanced list of commands [here](https://www.dropbox.com/s/3yej62wvqnmb8x6/Screen%20cheat%20sheet.docx?dl=0).
+There are additional advanced commands (e.g., open several split-screen processes within a single terminal), you can find a more advanced list of commands [here](https://www.dropbox.com/s/3yej62wvqnmb8x6/Screen%20cheat%20sheet.docx?dl=1).
