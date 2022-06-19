@@ -48,6 +48,7 @@
 
 ### Scripts
 - [[Cantera|cantera]]
+  - [[Stirred reactor|stirred reactor]]
 
 ### Check lists
 - [[Entering|entering]]
