@@ -36,9 +36,13 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Scientific Data](https://www.nature.com/sdata/): Descriptions of scientifically valuable datasets, and research that advances the sharing and reuse of scientific data. IF: 6.444
 
+- [Digital Discovery](https://www.rsc.org/journals-books-databases/about-journals/digital-discovery): Integration of digital and automation tools with science. IF: N/A (young)
+
 - [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF: 14.136
 
 - [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
+
+- [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 1.955
 
 
 ## Open Access
