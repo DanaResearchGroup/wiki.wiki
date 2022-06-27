@@ -77,3 +77,6 @@ Here are the typical kinds of information found in most abstracts:
 
 (sources: [wisc](https://writing.wisc.edu/handbook/assignments/writing-an-abstract-for-your-research-paper/), [scribbr](https://www.scribbr.com/dissertation/abstract/))
 
+# Technical writing: LaTeX
+
+We use the LaTeX language to write manuscripts, and specifically using [Overleaf](https://www.overleaf.com/) which is a collaborative platform.
