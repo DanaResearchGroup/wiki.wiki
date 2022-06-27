@@ -19,3 +19,8 @@ Use [Matplotlib](https://matplotlib.org/), a powerful python based plotting tool
 
 See many [examples here](https://matplotlib.org/stable/gallery/index.html).
 
+
+# Professional Figures in seconds
+
+Use [Biorender](https://biorender.com/) to create professional figures and/or posters.
+You can get a free account via Technion.
