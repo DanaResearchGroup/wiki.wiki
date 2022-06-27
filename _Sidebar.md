@@ -46,11 +46,6 @@
 - [[Graphics|graphics]]
 - [[Posters|posters]]
 
-### Scripts
-- [[Cantera|cantera]]
-  - [[Stirred reactor|stirred reactor]]
-- [[ARC|arc]]
-
 ### Check lists
 - [[Entering|entering]]
 - [[Departing|departing]]
