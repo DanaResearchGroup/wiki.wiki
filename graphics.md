@@ -11,3 +11,11 @@ How to pick the least wrong colors: https://matthewstrom.com/writing/how-to-pick
 RMG: https://rmg.mit.edu/molecule_search
 
 SMILES Drawer: https://smilesdrawer.surge.sh/playground.html
+
+
+## Plots in Python
+
+Use [Matplotlib](https://matplotlib.org/), a powerful python based plotting tool
+
+See many [examples here](https://matplotlib.org/stable/gallery/index.html).
+
