@@ -2,6 +2,7 @@
 
 Below are some practical tips for scientific writing from the ["Molecular Podcasting"](https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT) podcast by Darren Lipomi.
 
+Also, the Technion has a Writing Center, where you can have an instructor to help you with your writing in a 1:1 setting. Note that it is for a fee. Contact [ha.writingcenter@gmail.com](mailto:ha.writingcenter@gmail.com) for more info.
 
 <strong>What is a paper?</strong>
 
