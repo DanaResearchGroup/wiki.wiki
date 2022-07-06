@@ -42,7 +42,9 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
 
-- [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 1.955
+- [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 8.489
+
+- [Journal of Cheminformatics](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 1.955
 
 
 ## Open Access
