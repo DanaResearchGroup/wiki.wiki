@@ -42,7 +42,7 @@
 - At the beginning of each semester, we’ll all select an appropriate time that works for everyone’s course schedules and other commitments (some time between 9 am and 6 pm during weekdays). We’ll also assign each week to a member of the group, taking turns as equitably as possible.
 - We also hold weekly “subgroup” meetings for particular subtopics in the group. In these subgroup meetings, we’ll have informal research updates in a round-table style discussion, where each person might present 1-3 slides of that week’s results and lead a brief, informal discussion. Each member of the group will have a primary subgroup where they’ll provide an update, and several members will have a secondary subgroup where they participate and provide feedback. This does increase the number of meetings you’ll be expected to go to, but I think it’s important to promote technical discussions and more frequent interactions between us all.
 - Slides from group meetings should be placed in the shared Dropbox folder. Any notebooks/scripts from coding demos should be placed on GitHub: https://github.com/DanaResearchGroup/DRGScripts.
-- We record our virtual (Zoom) group meetings on our internal servers. We do not publicly open them, so everyone can feel free to express. THe recordings will only be used to the benefit of new group members to learn from.
+- We record our group meetings on our internal servers. We do not publicly open them, so everyone can feel free to express. The recordings will only be used to the benefit of new group members to learn from.
 
 
 ### Wellness, Work Hours, and Expectations 
