@@ -52,3 +52,7 @@ We try to publish in an open access format as much as possible (sometimes it's r
 Note that the Technion has agreements on [discounts](https://library.technion.ac.il/oa-discounts/) for publishing in Open Access.
 
 When publishing in open access is not possible, or when a faster track to publication is desired, we can use services such as [ChemRxiv](https://chemrxiv.org/). Papers can be uploaded after they are sent to a Journal, before being accepted.
+
+## Journal abbreviations
+
+Use the [CASSI search tool](https://cassi.cas.org/) to find correct Journal abbreviations for your citations.
