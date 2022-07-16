@@ -46,6 +46,7 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Journal of Cheminformatics](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 8.489
 
+- [Computer Physics Communications](https://www.journals.elsevier.com/computer-physics-communications): Research papers and application software in the broad field of computational physics. IF: 4.717
 
 ## Open Access
 
