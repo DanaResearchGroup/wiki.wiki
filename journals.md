@@ -2,7 +2,23 @@
 
 This is a list of journals that are interesting/relevant for our group. Feel free to extend the list with additional relevant information. (IFs updated for 2020 data)
 
+### Kinetics:
+
 - [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF: 1.462
+
+### Chemistry:
+
+- [RSC Advances](https://pubs.rsc.org/en/journals/journalissues/ra#!issues): Advances in chemistry. IF: 3.361
+
+- [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): Enhancing understanding and efficiency of reactions. IF: 4.239
+
+- [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF: 15.336
+
+- [Chemical Reviews](https://pubs.acs.org/journal/chreay): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF: 60.622
+
+- [Nature Chemistry](https://www.nature.com/nchem/): High-quality papers that describe the most significant and cutting-edge research in all areas of chemistry. IF: 24.427
+
+### Physical chemistry:
 
 - [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
 
@@ -14,11 +30,7 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641): Bridging the gap between chemistry and physics. IF: 3.102
 
-- [RSC Advances](https://pubs.rsc.org/en/journals/journalissues/ra#!issues): Advances in chemistry. IF: 3.361
-
-- [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): Enhancing understanding and efficiency of reactions. IF: 4.239
-
-- [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF: 15.336
+### Energy:
 
 - [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF: 3.757
 
@@ -26,27 +38,32 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Fuel Communications](https://www.journals.elsevier.com/fuel-communications): The sister journal of Fuel. IF: N/A (young)
 
-- [Molecular Pharmaceutics](https://pubs.acs.org/journal/mpohbp): Publishes the results of original research that contributes significantly to the molecular mechanistic understanding of drug delivery and drug delivery systems. IF: 4.939
+- [Energy Conversion and Management](https://www.journals.elsevier.com/energy-conversion-and-management): interdisciplinary and original research on all important energy topics. IF: 11.533
+
+- [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
+
+### Cheminformatics
 
 - [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF: 4.956
-
-- [Chemical Reviews](https://pubs.acs.org/journal/chreay): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF: 60.622
-
-- [Nature Chemistry](https://www.nature.com/nchem/): High-quality papers that describe the most significant and cutting-edge research in all areas of chemistry. IF: 24.427
 
 - [Scientific Data](https://www.nature.com/sdata/): Descriptions of scientifically valuable datasets, and research that advances the sharing and reuse of scientific data. IF: 6.444
 
 - [Digital Discovery](https://www.rsc.org/journals-books-databases/about-journals/digital-discovery): Integration of digital and automation tools with science. IF: N/A (young)
 
-- [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF: 14.136
-
-- [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
-
 - [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 1.955
 
 - [Journal of Cheminformatics](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 8.489
 
+### Other:
+
+- [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF: 14.136
+
 - [Computer Physics Communications](https://www.journals.elsevier.com/computer-physics-communications): Research papers and application software in the broad field of computational physics. IF: 4.717
+
+### Pharmaceutical:
+
+- [Molecular Pharmaceutics](https://pubs.acs.org/journal/mpohbp): Publishes the results of original research that contributes significantly to the molecular mechanistic understanding of drug delivery and drug delivery systems. IF: 4.939
+
 
 ## Open Access
 
