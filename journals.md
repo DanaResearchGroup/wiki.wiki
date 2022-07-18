@@ -4,7 +4,7 @@ Why does Journal choice matter?
 Although it is possible for everyone to find titles and abstracts of all articles, people have finite time, so they tend to only look at papers in journals they see as a good fit for them, or that have a reputation of being "good journals". This does not 100% correlate with Impact Factor.
 In addition, some Journals are picky in accepting certain types of articles. It is no sense wasting our time submitting to a journal that is going to reject the work because it doesn’t like the type of article. Also, often one has to tell the next journal they submit to that the article was already submitted and rejected, which increases the probability it will be rejected again. Finding a proper venue for our hard work is important.
 
-Belowis a list of journals that are interesting/relevant for our group. Feel free to extend the list with additional relevant information. (IFs updated for 2020 data)
+Below is a list of journals that are interesting/relevant for our group. Feel free to extend the list with additional relevant information. (IFs updated for 2020 data)
 
 ### Kinetics:
 
