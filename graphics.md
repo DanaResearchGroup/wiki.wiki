@@ -24,3 +24,7 @@ See many [examples here](https://matplotlib.org/stable/gallery/index.html).
 
 Use [Biorender](https://biorender.com/) to create professional figures and/or posters.
 You can get a free account via Technion.
+
+Beautiful and easy data visualization and storytelling: https://flourish.studio/
+
+Make an appealing short video in seconds: https://lumen5.com
