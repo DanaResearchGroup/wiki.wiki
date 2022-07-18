@@ -8,7 +8,7 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 ### Kinetics:
 
-- [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF: 1.462
+- [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601) (IJCK): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF: 1.462
 
 ### Chemistry:
 
@@ -24,15 +24,15 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 ### Physical chemistry:
 
-- [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
+- [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
 
-- [The Journal of Physical Chemistry B](https://pubs.acs.org/journal/jpcbfk): Publishes experimental, theoretical and computational research in the area of biophysics, biochemistry, biomaterials, and soft matter. IF: 2.991
+- [The Journal of Physical Chemistry B](https://pubs.acs.org/journal/jpcbfk) (JPCB): Publishes experimental, theoretical and computational research in the area of biophysics, biochemistry, biomaterials, and soft matter. IF: 2.991
 
-- [The Journal of Physical Chemistry C](https://pubs.acs.org/journal/jpccck): Publishes experimental, theoretical and computational research on the physical chemistry of nano, low-dimensional and bulk materials; chemical transformations at interfaces; and energy conversion and storage. IF: 4.126
+- [The Journal of Physical Chemistry C](https://pubs.acs.org/journal/jpccck) (JPCC): Publishes experimental, theoretical and computational research on the physical chemistry of nano, low-dimensional and bulk materials; chemical transformations at interfaces; and energy conversion and storage. IF: 4.126
 
-- [Physical Chemistry Chemical Physics (PCCP)](https://www.rsc.org/journals-books-databases/about-journals/pccp/): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 3.676
+- [Physical Chemistry Chemical Physics](https://www.rsc.org/journals-books-databases/about-journals/pccp/) (PCCP): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 3.676
 
-- [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641): Bridging the gap between chemistry and physics. IF: 3.102
+- [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641) (CPC): Bridging the gap between chemistry and physics. IF: 3.102
 
 ### Energy:
 
@@ -40,7 +40,7 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Fuel](https://www.journals.elsevier.com/fuel): Science and Technology of Fuel and Energy. IF: 6.609
 
-- [Fuel Communications](https://www.journals.elsevier.com/fuel-communications): The sister journal of Fuel. IF: N/A (young)
+- [Fuel Communications](https://www.journals.elsevier.com/fuel-communications) (JFUECO): The sister journal of Fuel. IF: N/A (young)
 
 - [Energy Conversion and Management](https://www.journals.elsevier.com/energy-conversion-and-management): interdisciplinary and original research on all important energy topics. IF: 11.533
 
@@ -48,7 +48,7 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 ### Cheminformatics
 
-- [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF: 4.956
+- [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8) (JCIM): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF: 4.956
 
 - [Scientific Data](https://www.nature.com/sdata/): Descriptions of scientifically valuable datasets, and research that advances the sharing and reuse of scientific data. IF: 6.444
 
