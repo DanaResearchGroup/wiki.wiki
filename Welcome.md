@@ -25,18 +25,6 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 - Workspace: Our office is located in the Chemical Engineering Department on the third floor, room 321. This is where graduate students sit. 
 Undergraduate students can use the available computers at the office or work on their own computer. We encourage undergraduate students to work from the office as well to make connections with group members and to ask questions.
 
-- Get Linux:
-  Linux is an excellent platform for programmers, both new and experienced. Our office and lab computers mostly run Linux. If you'd like, you can also convert your own machine to gain even more experience with it. (Practical tips: MS Office is unavailable on Linux, there a free similar software, or you can use Office 365 online.)
-  The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop">Ubuntu</a>“.
-
-  There are several ways to install Linux:
-
-  - Pure Linux: You can install Linux on your PC/laptop instead of Windows. For that, you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.
-  - Dual Boot: You can configure your computer to be able to boot up both Windows and Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires some experience, ask us for help.
-  - Virtual Machine: This is the recommended way for **new users**. Your computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.
-    Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer.
-
-
 - Python:
   Python is the main programming language we will be using.
   <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
