@@ -33,7 +33,7 @@ Write the abstract in the present tense- different from the rest of the paper wh
 <li><strong>Introduction:</strong></li> 
 Eye catching first sentence: What we did, why we did it. What's new? And who cares?
 
-Make sure to answer to answer those questions as explicitly as possible. 
+Make sure to answer those questions as explicitly as possible. 
 
 <li><strong>Background:</strong></li> 
 Allows you to make friends with other people in the field. Naming coworkers- saying that because of their work there are new questions that have come up that we are trying to answer. What are the holes in the literature of the field and why is filling there holes important. 
