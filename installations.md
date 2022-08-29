@@ -1,10 +1,7 @@
 # Operating System
 Ubuntu: [regular installation](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview), virtual machine (VM), and with the [Windows Subsystem for Linux](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/) (WSL).
-WARNING: Fuller doesn't know anything about running with VM or WSL, so don't ask!
 
-Other Linux distributions should work - our software (RMG / ARC / T3 / TCKDB as described below) has been installed and tested on:
- - Ubuntu 20.04 LTS
- - Fedora 33
+Here's a good set of instructions for installing Windows and Linux as [Dual Boot](https://www.freecodecamp.org/news/how-to-dual-boot-any-linux-distribution-with-windows/). It is not straight forward, consult someone before starting to avoid loosing information.
 
 # Python
 [Anaconda](https://www.anaconda.com/products/individual) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment and Python package management
