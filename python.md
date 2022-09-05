@@ -47,7 +47,7 @@ After understanding the fundamentals, let's move to more advanced topics.
 - list comprehension
 - generators such as range(x), and the difference between a generator and a list
 - Type hints
-- `Class` and object oriented programming (OOP): `self`, `__init__()`, instance variables, arguments and attributes, class inheritence
+- `Class` and object-oriented programming (OOP): `self`, `__init__()`, instance variables, arguments and attributes, class inheritance
 
 An even more advanced topic is [Design Patterns](https://education.molssi.org/oop_and_design_patterns/). Make sure you master all of the above and gain experience coding in Python before learning Design Patterns.
 
