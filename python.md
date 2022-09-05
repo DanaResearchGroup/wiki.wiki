@@ -33,7 +33,7 @@ Make sure that you master the fundamentals first. It might be tempting to jump i
 
 - Variables (used to store data)
 - Operators (used to assign, compare, add values)
-- Condition statements (like `if`, `else`, and `elif` that helps control the code flow)
+- Condition statements (like `if`, `else`, and `elif` that help control the code flow)
 - Functions (re-usable code blocks to perform specific actions)
 - Data types (integers, floats, binaries, lists, tuples, dictionaries)
 - Loops (`for`, `while`)
