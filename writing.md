@@ -61,6 +61,8 @@ A good manuscript outline will contain the following elements:
 - Discussion: any placeholder discussion sections of interesting analyses/conclusions that we already know can be included.
 - SI: any placeholder SI sections that define the total set of experiments to be performed for the paper.
 
+Additional writing tips: https://clauswilke.com/virtualbooks/
+
 # Tips for writing an abstract
 
 Writing an abstract is usually the last thing we do in a paper.
