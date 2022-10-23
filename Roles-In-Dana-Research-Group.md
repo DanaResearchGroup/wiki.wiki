@@ -1,4 +1,4 @@
-# Roles In Dana Research Group 
+
 
 ### Software Repositories:
 - ARC leading dev: Kfir Kaplan.
