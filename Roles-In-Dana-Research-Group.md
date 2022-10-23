@@ -18,5 +18,5 @@
 - Group Wiki editor - Michal Keslin.
 - Group website accountable - Calvin Pieters.
 - Group meetings organizer - Lilach Naamat.
-- Branding & Social media - Nelly Mitnik V & Michal Keslin.
+- Branding & Social media - Nelly Mitnik & Michal Keslin.
 - In charge of social - Tom Dvir & Gali Bar-Shalom.
