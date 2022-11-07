@@ -21,4 +21,17 @@ zeus_all_q (24 h), zeus_long_q (72 h), zeus_short_q (3 h).
 * One can work on GPUs (2 GPU nodes are available for public usage), the queue is  gpu_v100_q.
 Each GPU node contains 40 cores, 4 Tesla V100 graphical cards, and 378 GB RAM.
 
- 
+ # Queues
+
+You can submit PBS jobs on Zeus to following public queues defined on 24 compute nodes:  
+
+- zeus_short_q (3 h)
+- zeus_all_q   (24 h)
+- zeus_new_q   (72 h)
+- zeus_long_q  (168 h)
+
+Each compute node contains 80 core-threads and 378 GB RAM.
+zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
+
+GPU nodes:  gpu_v100_q
+Each GPU node contains 40 CPU cores, 4 Tesla V100 graphical cards and 378 GB RAM
