@@ -1,6 +1,6 @@
 # Zeus Server
 
-# directions to request an account for new users:
+# Directions to request an account for new users:
 
 1. HPC Account request form https://reg-hpc.technion.ac.il/
 
@@ -21,7 +21,7 @@ zeus_all_q (24 h), zeus_long_q (72 h), zeus_short_q (3 h).
 * One can work on GPUs (2 GPU nodes are available for public usage), the queue is  gpu_v100_q.
 Each GPU node contains 40 cores, 4 Tesla V100 graphical cards, and 378 GB RAM.
 
- # Queues
+# Queues
 
 You can submit PBS jobs on Zeus to following public queues defined on 24 compute nodes:  
 
@@ -35,3 +35,9 @@ zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
 
 GPU nodes:  gpu_v100_q
 Each GPU node contains 40 CPU cores, 4 Tesla V100 graphical cards and 378 GB RAM
+
+# More info
+
+find detailed information  regarding ZEUS cluster at the following web-page:  https://cis.technion.ac.il/en/hpc-cluster/
+
+For support on all issues related to ZEUS - questions, software installation, quota increase and other requests, etc., see https://cis.technion.ac.il/en/hpc-support/
