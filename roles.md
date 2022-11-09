@@ -2,7 +2,7 @@
 ## Daily Lives:
 1. Lab Safety Captains: Michal & Nelly
 1. Lab Maintenance: Calvin & Nelly
-1. Group Meetings Organizer: Lilac
+1. Group Meetings Organizer: Lilach
 1. Social Chairs: Tom & Gali
 1. Servers: 
    * Atlas: José Maria
