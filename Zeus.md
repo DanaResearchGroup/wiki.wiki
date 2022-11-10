@@ -8,7 +8,15 @@
 
 3. New users should specify Budget owner Alon Grinberg-Dana alon@technion.ac.il.
 
-4. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program.   
+4. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program.  
+
+# Setup
+After your account has been opened, create a shortcut on your computer to ZEUS:
+
+Go to Files -> Other Locations -> fill in the search bar the following: "sftp://[user@zeus.technion.ac.il](mailto:user@zeus.technion.ac.il)/" (do not forget to replace "user" with your user name). Type your password and enter to your home directory on ZEUS. Right-click on this path on the left side -> Add Bookmark -> rename to "ZEUS".
+
+Download Anaconda3 on your computer and drag the installation file to your home directory on ZEUS. Open the terminal in ZEUS and type: "bash Ana" press Tab and the file name would be completed. Press ENTER.
+ 
 
 # Gaussian
 * In order to execute Gaussian, the following command should be added to the submit script:
