@@ -1,6 +1,6 @@
 # File Storage and Sharing
 The Technion provides access to [Microsoft OneDrive Cloud Storage](https://www.microsoft.com/en-ww/microsoft-365/onedrive/online-cloud-storage) accounts. These may be used for sharing files and collaborative development.
-While Microsoft does not directly support a Linux client, [installation instructions](https://github.com/abraunegg/onedrive/blob/master/docs/INSTALL.md) and [usage instructions](https://github.com/abraunegg/onedrive/blob/master/docs/USAGE.md) are available for a [FOSS client](https://github.com/abraunegg/onedrive).
+While Microsoft does not directly support a Linux client, [installation instructions](https://github.com/abraunegg/onedrive/blob/master/docs/INSTALL.md) and [usage instructions](https://github.com/abraunegg/onedrive/blob/master/docs/USAGE.md) are [available](https://github.com/abraunegg/onedrive).
 
 # Writing Papers and Manuscripts
 Drafting and formalizing research papers may be accomplished using similar tools and workflows to software development.
