@@ -38,6 +38,6 @@ To see a list of all screen sessions, type:
 
 There are additional advanced commands (e.g., open several split-screen processes within a single terminal), you can find a more advanced list of commands [here](https://www.dropbox.com/s/3yej62wvqnmb8x6/Screen%20cheat%20sheet.docx?dl=1).
 
-##Termination of jobs
+## Termination of jobs
 On the terminal type st to check the status of the current jobs running in Atlas. 
 Then, type condor_rm <job_id>, so it would terminate the job. 
