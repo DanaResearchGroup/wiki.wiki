@@ -4,5 +4,5 @@ Open a new terminal:<br>
 `rmge`<br>
 `rmgcode`<br>
 Open a new branch on your local: `git checkut -b rmgpy_importer`<br>
-`git remote add alondg https://github.com/alongd/RMG-Py/tree/importer` <br>
+`git remote add alondg https://github.com/alongd/RMG-Py.git` <br>
 
