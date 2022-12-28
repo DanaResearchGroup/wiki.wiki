@@ -17,4 +17,4 @@ Open a new terminal.<br>
 `git remote add alongd_db https://github.com/alongd/RMG-database.git`<br> 
 Compile the code (many changes):<br> `make clean` <br> `make`<br><br>
 
-Create a new folder in which your Chemkin file (.inp) 
+Create a new folder in which your Chemkin file (.inp) is located. Create inside that folder, a new file `importer.sh` and copy the following content in:<br>
