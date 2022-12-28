@@ -3,6 +3,9 @@ Importer is an interactive tool which helps to extract the species in a Chemkin 
 Open a new terminal:<br>
 `rmge`<br>
 `rmgcode`<br>
-Open a new branch on your local: `git checkut -b rmgpy_importer`<br>
 `git remote add alondg https://github.com/alongd/RMG-Py.git` <br>
+Open a new branch on your local: `git checkout -b rmgpy_importer alongd/importer`<br>
+`git fetch`<br>
+
+
 
