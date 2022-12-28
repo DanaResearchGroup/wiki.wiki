@@ -32,4 +32,6 @@ python -m cProfile -o importChemkin.profile $rmgpy_path/importChemkin.py \
 	--thermo Chemkin_file_name.inp \
 	--known SMILES.txt \
 	--port 8084 --noqm
-gprof2dot -f pstats  importChemkin.profile | dot -Tpdf -o importChemkin.profile.pdf```
+gprof2dot -f pstats  importChemkin.profile | dot -Tpdf -o importChemkin.profile.pdf 
+```<br>
+In the same folder, create a txt file `SMILEs.txt`
