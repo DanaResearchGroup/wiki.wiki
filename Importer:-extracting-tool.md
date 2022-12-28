@@ -18,7 +18,8 @@ Open a new terminal.<br>
 Compile the code (many changes):<br> `make clean` <br> `make`<br><br>
 
 Create a new folder and paste your Chemkin file (.inp). Create inside that folder, a new file `importer.sh` and copy the following content in  (make sure to change the name of your Chemkin file):<br>
-```#!/bin/bash
+```
+#!/bin/bash
 #BSUB -J port8084
 #BSUB -oo output.log
 #BSUB -eo error.log
@@ -33,5 +34,32 @@ python -m cProfile -o importChemkin.profile $rmgpy_path/importChemkin.py \
 	--known SMILES.txt \
 	--port 8084 --noqm
 gprof2dot -f pstats  importChemkin.profile | dot -Tpdf -o importChemkin.profile.pdf 
-```<br>
-In the same folder, create a txt file `SMILEs.txt`
+```
+<br>
+
+In the same folder, create a txt file `SMILES.txt` of small species that also exist in the Chemkin file. It's a good start point for the Importer tool. For instance: <br>
+```
+AR            [Ar]
+HE            [He]
+N2            N#N
+DMF           Cc1ccc(o1)C
+furan         c1ccoc1
+naphthalene   c1c2ccccc2ccc1
+C6H6          c1ccccc1
+toluene       Cc1ccccc1
+
+H2            [H][H]
+H2O           O
+H2O2          OO
+CH4           C
+HCHO          C=O
+CH3OH         CO
+CO2           O=C=O
+C2H6          CC
+C2H5OH        CCO
+C2H5OOH       CCOO
+CH3COOOH      CC(=O)OO
+C3H8          CCC
+```
+
+<br>
