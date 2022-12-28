@@ -17,4 +17,19 @@ Open a new terminal.<br>
 `git remote add alongd_db https://github.com/alongd/RMG-database.git`<br> 
 Compile the code (many changes):<br> `make clean` <br> `make`<br><br>
 
-Create a new folder in which your Chemkin file (.inp) is located. Create inside that folder, a new file `importer.sh` and copy the following content in:<br>
+Create a new folder and paste your Chemkin file (.inp). Create inside that folder, a new file `importer.sh` and copy the following content in  (make sure to change the name of your Chemkin file):<br>
+```#!/bin/bash
+#BSUB -J port8084
+#BSUB -oo output.log
+#BSUB -eo error.log
+#BSUB -n 1
+
+# Run under a profiler
+# Serve on Port 8084
+python -m cProfile -o importChemkin.profile $rmgpy_path/importChemkin.py \
+	--species Chemkin_file_name.inp \
+	--reactions Chemkin_file_name.inp \
+	--thermo Chemkin_file_name.inp \
+	--known SMILES.txt \
+	--port 8084 --noqm
+gprof2dot -f pstats  importChemkin.profile | dot -Tpdf -o importChemkin.profile.pdf```
