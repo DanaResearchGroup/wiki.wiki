@@ -9,7 +9,13 @@ Open a new terminal:<br>
 Open a new branch on your local: `git checkout -b rmgpy_importer alongd/importer`<br>
 `git fetch`<br>
 Compile the code (many changes): <br>`make clean` <br> `make`<br>
-Make sure that Cherrypy is installed: `conda install cherrypy `<br><br>
+Make sure that Cherrypy is installed: `conda install cherrypy `<br>
+Now let's create an old version of rmg environment: `deact`<br>
+
+Make sure Mamba is installed: `conda install mamba -n base -c conda-forge`<br>
+Then create the environment: `mamba env create -f environment.yml`<br>
+`conda activate rmg_importer`<br><br>
+
 RMG-Database:<br>
 Open a new terminal.<br>
  `rmge` <br> `dbcode` <br> 
