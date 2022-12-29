@@ -72,7 +72,7 @@ Open a terminal in that folder, activate the new environment:<br>
 
 `conda activate rmg_importer` 
 then write: 
-`./import.sh`
+`./importer.sh`
 <br><br>
 
 While running the Importer tool, you can interactively view the output: [http://localhost:8084](http://localhost:8084)
