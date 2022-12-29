@@ -13,7 +13,8 @@ Make sure that Cherrypy is installed: `conda install cherrypy `<br>
 Now let's create an old version of rmg environment: `deact`<br>
 
 Make sure Mamba is installed: `conda install mamba -n base -c conda-forge`<br>
-Then create the environment: `mamba env create -f environment.yml`<br><br>
+Then create the environment: `mamba env create -f environment.yml`<br>
+Go to: `/home/nelly/anaconda3/envs/rmg_importer/lib/` , copy the file: `libmkl_rt.so.1` and paste in the same folder and rename it to: `libmkl_rt.so.2`<br>
 
 RMG-Database:<br>
 Open a new terminal.<br>
