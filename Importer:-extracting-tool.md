@@ -13,8 +13,7 @@ Make sure that Cherrypy is installed: `conda install cherrypy `<br>
 Now let's create an old version of rmg environment: `deact`<br>
 
 Make sure Mamba is installed: `conda install mamba -n base -c conda-forge`<br>
-Then create the environment: `mamba env create -f environment.yml`<br>
-`conda activate rmg_importer`<br><br>
+Then create the environment: `mamba env create -f environment.yml`<br><br>
 
 RMG-Database:<br>
 Open a new terminal.<br>
@@ -69,5 +68,8 @@ C3H8          CCC
 ```
 
 <br>
+Open a terminal in that folder, activate the new environment:<br> `conda activate rmg_importer` <br>
+`./import.sh` <br>
+
 While running the Importer tool, you can interactively view the output: [http://localhost:8084](http://localhost:8084)
 <br>
