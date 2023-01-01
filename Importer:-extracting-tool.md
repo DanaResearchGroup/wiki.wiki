@@ -9,21 +9,22 @@ Open a new terminal:<br>
 Open a new branch on your local: `git checkout -b rmgpy_importer alongd/importer`<br>
 `git fetch`<br>
 Compile the code (many changes): <br>`make clean` <br> `make`<br>
-Make sure that Cherrypy is installed: `conda install cherrypy `<br>
+
 Now let's create an old version of rmg environment: `deact`<br>
 
 Make sure Mamba is installed: `conda install mamba -n base -c conda-forge`<br>
 Then create the environment: `mamba env create -f environment.yml`<br>
-Go to: `/home/nelly/anaconda3/envs/rmg_importer/lib/` , copy the file: `libmkl_rt.so.1` and paste in the same folder and rename it to: `libmkl_rt.so.2`<br>
+Make sure that Cherrypy is installed: `conda install cherrypy `<br>
+Go to: `/home/[user_name]/anaconda3/envs/rmg_importer/lib/` , copy the file: `libmkl_rt.so.1` and paste in the same folder and rename it to: `libmkl_rt.so.2`<br>
 
 RMG-Database:<br>
 Open a new terminal.<br>
  `rmge` <br> `dbcode` <br> 
 `git fetch`<br>
-`git remote add alongd_db https://github.com/alongd/RMG-database.git`<br> 
-Compile the code (many changes):<br> `make clean` <br> `make`<br><br>
+`git remote add alongd_db https://github.com/alongd/RMG-database.git`<br> <br>
 
-Create a new folder and paste your Chemkin file (.inp). Create inside that folder, a new file `importer.sh` and copy the following content in  (make sure to change the name of your Chemkin file and that the file is executable):<br>
+
+Create a new folder and paste your Chemkin file (.inp) [make sure you have the thermo data inside or in another file and edit the imoort.sh in which file everything is located]. Create inside that folder, a new file `importer.sh` and copy the following content in  (make sure to change the name of your Chemkin file and that the file is executable):<br>
 ```
 #!/bin/bash
 #BSUB -J port8084
