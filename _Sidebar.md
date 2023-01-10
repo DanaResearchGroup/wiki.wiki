@@ -38,8 +38,9 @@
 ### How-to's
 - [[Installations|installations]]
 - [[Cantera Update|Cantera Update]]
-- [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
-- [[Windows Alias|Windows Powershell Alias]]
+- Working From Home
+  - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
+  - [[Windows Alias|Windows Powershell Alias]]
 
 ### Dissemination
 - [[Writing|writing]]
