@@ -89,7 +89,6 @@ code --install-extension donjayamanne.git-extension-pack
 code --install-extension donjayamanne.githistory
 code --install-extension eamodio.gitlens
 code --install-extension fnando.linter
-code --install-extension Gerrnperl.outline-map
 code --install-extension GitHub.vscode-pull-request-github
 code --install-extension GrapeCity.gc-excelviewer
 code --install-extension ms-python.isort
@@ -105,6 +104,13 @@ code --install-extension rioj7.command-variable
 code --install-extension rioj7.context-menu-extra
 code --install-extension tal7aouy.theme
 code --install-extension ziyasal.vscode-open-in-github
+code --install-extension bierner.github-markdown-preview
+code --install-extension bierner.markdown-checkbox
+code --install-extension bierner.markdown-emoji
+code --install-extension bierner.markdown-footnotes
+code --install-extension bierner.markdown-mermaid
+code --install-extension bierner.markdown-preview-github-styles
+code --install-extension bierner.markdown-yaml-preamble
 ```
 
 You may also install additional extensions if you wish. There are a plethora to choose from!
