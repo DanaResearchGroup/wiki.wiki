@@ -38,7 +38,7 @@
 ### How-to's
 - [[Installations|installations]]
 - [[Cantera Update|Cantera Update]]
-- [[SSH & Office Access|Allow SSH Office Access & Logging into the Office Terminal]]
+- [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
 
 ### Dissemination
 - [[Writing|writing]]
