@@ -10,8 +10,7 @@
 
 4. Under "Software packages", specify the software you will work with, for example: Gaussian, Molpro, Orca etc.
 
-5. New users should specify Budget owner Alon Grinberg Dana, alon@technion.ac.il, phone: 04-
-8292117.
+5. New users should specify Budget owner Alon Grinberg Dana, alon@technion.ac.il, phone: 04-8292117.
 
 
 # Setup
