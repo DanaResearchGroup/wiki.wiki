@@ -6,9 +6,13 @@
 
 2. Detailed information on the cluster  https://cis.technion.ac.il/en/hpc-cluster/
 
-3. New users should specify Budget owner Alon Grinberg-Dana alon@technion.ac.il.
+3. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program, in addition to Technion - General user.  
 
-4. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program.  
+4. Under "Software packages", specify the software you will work with, for example: Gaussian, Molpro, Orca etc.
+
+5. New users should specify Budget owner Alon Grinberg Dana, alon@technion.ac.il, phone: 04-
+8292117.
+
 
 # Setup
 After your account has been opened, create a shortcut on your computer to ZEUS:
