@@ -41,6 +41,7 @@
 - Working From Home
   - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
   - [[Windows Alias|Windows Powershell Alias]]
+  - [[Access Server and Office Drives|Access Server and Office Drives]]
 
 ### Dissemination
 - [[Writing|writing]]
