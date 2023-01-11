@@ -60,3 +60,19 @@ function office { ssh "office_username@office_ip_address" }
 ```console
 & $profile
 ```
+
+## Error: "...Cannot be loaded because running scrips is disabled on this system"
+
+If you receive this error, then you will need to perform the following instructions to allow for profile loading.
+
+1. Open Powershell by selecting "Run as Administrator"
+
+    <img src=https://www.sharepointdiary.com/wp-content/uploads/2014/03/PowerShell-Run-as-Administrator.png>
+
+2. Set the execution policy with the following command:
+
+    ```console
+    Set-ExectutionPolicy RemoteSigned
+    ```
+
+3. Type `Y` when prompted
