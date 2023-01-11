@@ -12,7 +12,7 @@ sudo apt-get install openssh-server
 ## 2. Enabling SSH
 In a Linux terminal (CTRL + ALT + T), enter the following line:
 ```console
-sudo systemctl enable ssh -now
+sudo systemctl enable ssh --now
 ```
 
 ## 3. Starting SSH
