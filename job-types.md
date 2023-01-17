@@ -74,7 +74,7 @@ We call these internal rotors "hindered rotors", meaning that there is some barr
 
 ## IRC
 
-Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbes a TS in both directions of the displacement normal mode corresponding to the imaginary frequency and optimizes each of the two resulting geometries into wells. We then get the result of the lowest energy path that connects the TS to the reactants and products well. This method allows us to make sure that our TS geometry really corresponds to the reaction we care about. Here are two visualizations of TSs:
+Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbs a TS in both directions of the displacement normal mode corresponding to the imaginary frequency and optimizes each of the two resulting geometries into wells. We then get the result of the lowest energy path that connects the TS to the reactants and products well. This method allows us to make sure that our TS geometry really corresponds to the reaction we care about. Here are two visualizations of TSs:
 
 ![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/IRC_1.gif)
 
