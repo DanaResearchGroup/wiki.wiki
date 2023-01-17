@@ -24,7 +24,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 - **International Combustion Symposium**, http://www.combustionsymposia.org (The Combustion Institute)
 - **European Combustion Meeting**, https://www.combustioninstitute.org/ci-event/10th-european-combustion-meeting/
 - International Symposium on Gas Kinetics and Related Phenomena, https://www.ipc.kit.edu/GasKinSymp/index.php
-- **International Conference on Chemical Kinetics (ICCK)**. ICCK is the main reactions conference dominated by chemists, https://waset.org/chemical-kinetics-conference-in-december-2020-in-sydney
+- **International Conference on Chemical Kinetics (ICCK)**. ICCK is the main reactions conference dominated by chemists, https://icck2019.sciencesconf.org/
 - Physics and Chemistry of Combustion and Processes in Extreme Environments, http://comphyschem.ssau.ru/en/
 - The International Conference on Analytical and Applied Pyrolysis
 - American Conference on Theoretical Chemistry
