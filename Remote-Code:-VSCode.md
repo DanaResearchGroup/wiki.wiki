@@ -33,7 +33,7 @@ Keep pressing enter until you are required to write 'yes'
 After created, you will then need to run the following two commands:
 
 ```console
-$ eval "$(ssh-agent -s)"
+eval "$(ssh-agent -s)"
 ```
 
 ```console
