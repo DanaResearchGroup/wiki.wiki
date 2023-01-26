@@ -30,16 +30,6 @@ ssh-keygen -t ed25519
 ```
 Keep pressing enter until you are required to write 'yes'
 
-After created, you will then need to run the following two commands:
-
-```console
-eval "$(ssh-agent -s)"
-```
-
-```console
-ssh-add ~/.ssh/id_ed25519
-```
-
 ### ***Authorize your Windows machine to connect***
 Run one of the following commands, in a local PowerShell window replacing user and host name as appropriate to copy your local public key to the SSH host.
 
@@ -52,6 +42,16 @@ $pubKey=(Get-Content "$PUBKEYPATH" | Out-String); ssh "$USER_AT_HOST" "mkdir -p 
 
 
 ### ***Authorize your macOS or Linux machine to connect***
+
+After you created the ssh-keys from before, you will then need to run the following two commands:
+
+```console
+eval "$(ssh-agent -s)"
+```
+
+```console
+ssh-add ~/.ssh/id_ed25519
+```
 
 Run one of the following commands, in a local terminal window replacing user and host name as appropriate to copy your local public key to the SSH host.
 ```console
