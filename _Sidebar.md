@@ -23,6 +23,7 @@
   - [[Desktop software applications for research and writing|desktop-software]]
 - Chemistry
   - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
+- [[Debugging|Debugging]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
 
