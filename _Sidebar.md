@@ -24,6 +24,7 @@
 - Chemistry
   - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
 - [[Debugging|Debugging]]
+- [[Debug Configurations|Debug Configurations]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
 
