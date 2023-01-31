@@ -10,6 +10,8 @@ Currently, there are no solutions provided by Microsoft for installing OneDrive 
   - [Solution 1 - Electron Wrapped O365](#solution-1---electron-wrapped-office-365)
   - [Solution 2 - Virtual Machine Windows](#solution-2---virtual-machine-windows)
 
+> **Important:** If you are to go with Solution 1 for Microsoft Office 365 installation, then ensure you have completed the OneDrive set up as this is required!
+
 ## OneDrive
 
 The current open source solution is to use a Command-Line Interface (CLI) of OneDrive in combination with another open source project that provides a GUI.
