@@ -419,7 +419,7 @@ Once it has started, you will then need to open it (Click 'Open')
 
 ##### Download and Install Office365
 
-Download the image of MS Office365 [here]([Imgur](https://i.imgur.com/pgZAtmo.png)) in your Virtual Windows Machine!
+Download the image of MS Office365 [here](https://massgrave.dev/office_c2r_links.html) in your Virtual Windows Machine!
 
 ![Imgur](https://i.imgur.com/e8A5w9C.png)
 
