@@ -25,6 +25,7 @@
   - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
 - [[Debugging|Debugging]]
 - [[Debug Configurations|Debug Configurations]]
+- [[Installing OneDrive and Microsoft Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
 
