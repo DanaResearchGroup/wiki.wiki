@@ -14,8 +14,8 @@ These inputs are:
 - **N_Features**: This variable stores the number of features per node in the molecular graph.
 - **Pair_Edges**:  This is a matrix that represents the edge features of the molecular graph. Each row of the matrix corresponds to an edge in the graph, and the columns represent the features of that edge (e.g., the bond type, the distance between the nodes, etc.). The size of the matrix is typically denoted as (P, F'), where F' is the number of features per edge.
 
-![Weave Model](https://storage.googleapis.com/wzukusers/user-29045707/images/59e4399c755cdQfRJJ7S/weave_d400.png#gh-light-mode-only)
-![Weave Model](https://i.imgur.com/4wvYsr5.jpg#gh-dark-mode-only)
+[![Weave Model#gh-light-mode-only](https://storage.googleapis.com/wzukusers/user-29045707/images/59e4399c755cdQfRJJ7S/weave_d400.png#gh-light-mode-only)](https://storage.googleapis.com/wzukusers/user-29045707/images/59e4399c755cdQfRJJ7S/weave_d400.png#gh-light-mode-only)
+[![Weave Model#gh-dark-mode-only](https://i.imgur.com/4wvYsr5.jpg#gh-dark-mode-only)](https://i.imgur.com/4wvYsr5.jpg#gh-dark-mode-only)
 
 ## Weave Featurization
 
