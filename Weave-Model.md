@@ -21,7 +21,7 @@ These inputs are:
 
 ### Example
 
-Our SMILES for this example is  - '[C-]#[O+]'
+Our SMILES for this example is  - `[C-]#[O+]`
 
 ![Carbon Monoxide](https://pubchem.ncbi.nlm.nih.gov/image/imgsrv.fcgi?cid=281&t=l)
 
