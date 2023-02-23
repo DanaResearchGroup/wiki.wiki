@@ -38,6 +38,7 @@
 - [[Kinetic modeling|kinetic-modeling]]
 - [[Pressure dependence|PDep]]
 - [[Atom and Bond Mapping|Atom And Bond Mapping]]
+- [[Weave Model|Weave Model]]
 
 ### How-to's
 - [[Installations|installations]]
