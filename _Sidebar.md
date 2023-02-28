@@ -39,6 +39,7 @@
 - [[Pressure dependence|PDep]]
 - [[Atom and Bond Mapping|Atom And Bond Mapping]]
 - [[Weave Model|Weave Model]]
+- [[DMPNN Model|DMPNN Model]]
 
 ### How-to's
 - [[Installations|installations]]
