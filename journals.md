@@ -46,6 +46,10 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
 
+### Chemical Engineering:
+
+- [Digital Chemical Engineering](https://www.sciencedirect.com/journal/digital-chemical-engineering): publishing new and novel interdisciplinary research across the domains of chemical engineering and digital sciences and technologies. interface between chemical engineering and digitalization related disciplines. contributions that advance the knowledge on data science, machine learning and computational sciences to tackle chemical engineering problems. The journal also publishes bespoke solutions and best practices for digital methodologies with a clear application background in the broad sense of chemical engineering, including materials, catalysis, processes, reactors, systems and society. IF: N/A (young)
+
 ### Cheminformatics
 
 - [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8) (JCIM): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF: 4.956
