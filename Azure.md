@@ -12,10 +12,10 @@
     - [Rebooting CycleCloud](#rebooting-cyclecloud)
     - [Checking if FlextNet License Manager is Running](#checking-if-flextnet-license-manager-is-running)
     - [Creating or Updating an Image from a VM](#creating-or-updating-an-image-from-a-vm)
-    - Creating User accounts on CycleCloud
+    - [Creating User accounts on CycleCloud](#creating-user-accounts-on-cyclecloud)
 3. [SLURM Commands](#slurm-commands)
-    - [Overview of SLURM commands](#overview-of-slurm-commands)
-    - [Common SLURM commands and their usage](#common-slurm-commands-and-their-usage)
+    - [Overview of SLURM](#overview-of-slurm)
+    - [Common SLURM commands](#common-slurm-commands)
     - [Submitting Jobs](#submitting-jobs)
 4. Troubleshooting
     - Common issues and their solutions
@@ -129,7 +129,7 @@ If you reboot the CycleCloud or no QChem jobs are able to run, you need to check
 
 4. You can then re-run the `lmutil lmstat` command to check if the FlexNet License Manager is running.
 
-### Creating or Updating an Image
+### Creating or Updating an Image from a VM
 
 Every node VM that is allocated during a job is created from an image. The image is a snapshot of a VM that contains the operating system and all the software that is needed to run the job. The image is stored in a storage account in Azure. The image is then used to create a VM that is used to run the job.
 
@@ -185,7 +185,7 @@ If the image needs to be updated, you can create a new VM from the current image
 >sudo ./cyclecloud_slurm.sh scale
 >```
 
-### Creating Users on CycleCloud
+### Creating User accounts on CycleCloud
 
 If you want to create your own user for both CycleCloud and the Scheduler VM (it will also show your username on SLURM), then you will need to access CycleCloud Web Interface and create a new user. The CycleCloud Web Interface can be accessed via the Public IP Address of the CycleCloud VM. The CycleCloud VM can be found in the Azure Portal.
 
