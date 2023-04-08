@@ -237,6 +237,8 @@ scancel <jobid> # Cancels a specific job
 scancel -u <username> # Cancels all jobs submitted by a specific user
 ```
 
+You can find a more comprehensive list of commands [here](https://slurm.schedmd.com/pdfs/summary.pdf).
+
 ### Submitting Jobs
 
 Jobs can be submitted to Slurm in a variety of ways. The most common way is to submit a job script. A job script is a file that contains the commands that are to be executed by the job. The job script is submitted to Slurm using the `sbatch` command.
