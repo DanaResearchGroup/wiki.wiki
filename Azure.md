@@ -3,16 +3,20 @@
 ## Table of Contents
 
 1. Azure Basics
-    - Overview of Azure Cloud Computing Platform
-    - Access the Azure Portal
-2. CycleCloud
-    - Overview of CycleCloud
-    - Rebooting CycleCloud
-    - Checking if FlextNet License Manager is Running
-    - Creating or Updating an Image from a VM
-3. SLURM Commands
-    - Overview of SLURM commands
-    - Common SLURM commands and their usage
+    - [Overview of Azure Cloud Computing Platform](#overview-of-azure-cloud-computing-platform)
+    - [What is the Cloud?](#what-is-the-cloud)
+    - [Access the Azure Portal](#access-the-azure-portal)
+    - [Dashboard: NFS Share Slurm](#dashboard-nfs-share-slurm)
+2. [CycleCloud](#cyclecloud)
+    - [Overview of CycleCloud](#overview-of-cyclecloud)
+    - [Rebooting CycleCloud](#rebooting-cyclecloud)
+    - [Checking if FlextNet License Manager is Running](#checking-if-flextnet-license-manager-is-running)
+    - [Creating or Updating an Image from a VM](#creating-or-updating-an-image-from-a-vm)
+    - Creating User accounts on CycleCloud
+3. [SLURM Commands](#slurm-commands)
+    - [Overview of SLURM commands](#overview-of-slurm-commands)
+    - [Common SLURM commands and their usage](#common-slurm-commands-and-their-usage)
+    - [Submitting Jobs](#submitting-jobs)
 4. Troubleshooting
     - Common issues and their solutions
     - Contacting Azure support
@@ -181,6 +185,30 @@ If the image needs to be updated, you can create a new VM from the current image
 >sudo ./cyclecloud_slurm.sh scale
 >```
 
+### Creating Users on CycleCloud
+
+If you want to create your own user for both CycleCloud and the Scheduler VM (it will also show your username on SLURM), then you will need to access CycleCloud Web Interface and create a new user. The CycleCloud Web Interface can be accessed via the Public IP Address of the CycleCloud VM. The CycleCloud VM can be found in the Azure Portal.
+
+1. Access the CycleCloud Web Interface via the Public IP Address of the CycleCloud VM.
+2. At the top right, there is a cog icon. It is called "Settings". Click on it.
+![Imgur](https://i.imgur.com/XodoI2W.png)
+3. Click on "Users" from the drop down menu.
+4. Then click "Create".
+![Imgur](https://i.imgur.com/zbb5O6H.png)
+5. Fill in the following details:
+    - `User Name`: {username}
+    - `Full Name`: {full name}
+    - `Email Address`: {email}
+    - `Password`: {password}
+    - `Confirm Password`: {password}
+    - `Email`: {email}
+    - `Super User`: "Checked"
+    - `Node Access`: "Checked"
+    - `SSH Public Key`: Here you will need to paste the public key that you generated for the VMs. You can find the public key in the `ubuntu-image_key.pub` file.
+6. Click on "Save".
+
+You will now be able to access the CycleCloud Web Interface using your new username and password, and also access the Scheduler VM using your new username.
+
 ## Slurm Commands
 
 ### Overview of Slurm
@@ -237,8 +265,6 @@ scancel <jobid> # Cancels a specific job
 scancel -u <username> # Cancels all jobs submitted by a specific user
 ```
 
-You can find a more comprehensive list of commands [here](https://slurm.schedmd.com/pdfs/summary.pdf).
-
 ### Submitting Jobs
 
 Jobs can be submitted to Slurm in a variety of ways. The most common way is to submit a job script. A job script is a file that contains the commands that are to be executed by the job. The job script is submitted to Slurm using the `sbatch` command.
@@ -253,7 +279,7 @@ The format of a job script is as follows:
 #!/bin/bash
 #SBATCH --partition=<partition> # The partition that the job will run on. This is not required as SLURM should be able to automatically determine the partition
 #SBATCH --job-name=<jobname> # The name of the job
-#SBATCH --cpus-per-task=<cpus> # The number of CPUs that the job will use. This is not required as SLURM should be able to automatically determine the number of CPUs
+#BATCH --cpus-per-task=<cpus> # The number of CPUs that the job will use. This is not required as SLURM should be able to automatically determine the number of CPUs
 #SBATCH --nodes=<nodes> # The number of nodes that the job will use
 #SBATCH --ntasks=<tasks> # The number of tasks that job steps run within the allocation will launch a maximum of number tasks and to provide for sufficient resourcese. The default is one task per node, but note that the --cpus-per-task option will change this default.
 #SBATCH --time=<time> # The amount of time that the job will run for
@@ -303,4 +329,3 @@ If you need to use multiple nodes, you can specify the number of nodes in your j
 #SBATCH --partition=short
 <commands to execute>
 ```
-
