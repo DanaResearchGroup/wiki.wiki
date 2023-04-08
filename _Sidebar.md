@@ -15,6 +15,7 @@
 - Servers
   - [[Atlas|Atlas]]
   - [[Zeus|Zeus]]
+  - [[Azure|Azure]]
 - [[Remote Access to Group Computers]]
 - Software
   - [[Software Engineering|software-engineering]]
