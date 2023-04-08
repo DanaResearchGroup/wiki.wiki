@@ -251,7 +251,7 @@ The format of a job script is as follows:
 #!/bin/bash
 #SBATCH --partition=<partition> # The partition that the job will run on. This is not required as SLURM should be able to automatically determine the partition
 #SBATCH --job-name=<jobname> # The name of the job
-#BATCH --cpus-per-task=<cpus> # The number of CPUs that the job will use. This is not required as SLURM should be able to automatically determine the number of CPUs
+#SBATCH --cpus-per-task=<cpus> # The number of CPUs that the job will use. This is not required as SLURM should be able to automatically determine the number of CPUs
 #SBATCH --nodes=<nodes> # The number of nodes that the job will use
 #SBATCH --ntasks=<tasks> # The number of tasks that job steps run within the allocation will launch a maximum of number tasks and to provide for sufficient resourcese. The default is one task per node, but note that the --cpus-per-task option will change this default.
 #SBATCH --time=<time> # The amount of time that the job will run for
