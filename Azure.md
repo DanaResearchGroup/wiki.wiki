@@ -61,7 +61,7 @@ There are *four* types of Cloud Computing:
 
 ### Access the Azure Portal
 
-Go to [portal.azure.com](portal.azure.com) and log in with your Microsoft account.
+Go to [portal.azure.com](https://portal.azure.com/#home) and log in with your Microsoft account.
 
 You should see the following page:
 
