@@ -329,3 +329,15 @@ If you need to use multiple nodes, you can specify the number of nodes in your j
 #SBATCH --partition=short
 <commands to execute>
 ```
+
+
+### To be added
+
+For mounting the mount drive
+
+```bash
+#!/bin/sh
+sudo sudo apt-get install nfs-common -y
+sudo mkdir -p /mount/nfsshareslurm/nfs
+sudo mount -t nfs nfsshareslurm.file.core.windows.net:/nfsshareslurm/nfs /mount/nfsshareslurm/nfs -o vers=4,minorversion=1,sec=sys
+```
