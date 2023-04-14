@@ -72,7 +72,7 @@ If you receive this error, then you will need to perform the following instructi
 2. Set the execution policy with the following command:
 
     ```console
-    Set-ExectutionPolicy RemoteSigned
+    Set-ExecutionPolicy RemoteSigned
     ```
 
 3. Type `Y` when prompted
