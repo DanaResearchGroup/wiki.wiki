@@ -45,7 +45,7 @@
 ### How-to's
 - [[Installations|installations]]
 - [[Cantera Update|Cantera Update]]
-- [[Reaction-Mechanism-Simulator|Reaction-Mechanism-Simulator]]
+- [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
   - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
   - [[Windows Alias|Windows Powershell Alias]]
