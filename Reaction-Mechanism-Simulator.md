@@ -2,6 +2,23 @@
 
 ## Introduction
 
+RMS is a Julia package designed for simulating and analyzing large chemical reaction mechanisms.
+
+RMS has been used in many applications:
+
+- Combustion:
+  - Ignition quality tester
+  - Rapid compression machine
+  - Shock tube
+  - Flow tube
+- Pharmaceutical degradation
+- Polymer film growth
+- Gas phase catalysis
+- Electrocatalytic reduction of Nitrogen to ammonia
+- Solid electrolyte interfaces in batteries
+- Liquid oxidation
+- Pyrolysis of heavy oils
+
 ## Updating RMS
 
 RMS is a package that has been developned on Julia. Therefore, when updates occur for RMS, it is necessary to update RMS through the Julia package manager. To do so, you will need to follow these steps:
