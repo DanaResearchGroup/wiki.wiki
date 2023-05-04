@@ -16,6 +16,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): Enhancing understanding and efficiency of reactions. IF: 4.239
 
+- [Chemical Science](https://www.rsc.org/journals-books-databases/about-journals/chemical-science/): A wide-ranging scope which covers the full breadth of the chemical sciences. Focuses on novel ideas, challenging questions and progressive thinking that bring undiscovered breakthroughs. IF: 9.969
+
 - [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF: 15.336
 
 - [Chemical Reviews](https://pubs.acs.org/journal/chreay): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF: 60.622
