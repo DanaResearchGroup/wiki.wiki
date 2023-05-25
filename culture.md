@@ -109,7 +109,7 @@
 
 
 ### Undergraduate Student-Specific Information
-- As an undergraduate researcher, you will be working closely with a graduate student or postdoc (once the group grows a bit larger - for now most undergraduate students work directly with Alon). The two of you should be meeting at least weekly (in person or via Zoom), even if you have frequent communication through other means (e.g., Slack) between meetings. I will join these meetings as-needed, since I am also invested in your success but might not have enough time to commit to a weekly frequency. 
+- As an undergraduate researcher, you will be working closely with a graduate student or postdoc. The two of you should be meeting at least weekly (in person or via Zoom), even if you have frequent communication through other means (e.g., Slack) between meetings. I will join these meetings as-needed, since I am also invested in your success but might not have enough time to commit to a weekly frequency. 
 - You’re encouraged to attend group and subgroup meetings! Depending on your project, I may suggest that you present a technical talk at a group meeting. This is a good and supportive environment to practice giving presentations.
 
 
