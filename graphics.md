@@ -1,6 +1,6 @@
 ## Colors
 
-Color Brewer: https://colorbrewer2.org/
+Consider using [ColorBrewer](https://colorbrewer2.org/) to select print-friendly and color-blind-safe colors for your graphics.
 
 How to pick the least wrong colors: https://matthewstrom.com/writing/how-to-pick-the-least-wrong-colors/
 
