@@ -24,6 +24,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Nature Chemistry](https://www.nature.com/nchem/): High-quality papers that describe the most significant and cutting-edge research in all areas of chemistry. IF: 24.427
 
+- [Nature Synthesis](https://www.nature.com/natsynth/): High-quality papers that describe from all areas of chemical and materials synthesis. IF: 69.504
+
 ### Physical chemistry:
 
 - [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
