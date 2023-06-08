@@ -52,7 +52,7 @@ Note: When you get to step number 6, make sure to add these commands to your <co
 
 When arriving to step 7 of running RMG for the first time, copy an example RMG input file from the folder <code>/Code/RMG-Py/examples/rmg/super_minimal/</code>. Paste this file in a new folder, e.g., <code>/Code/runs/RMG/example1/</code>. [Open the terminal in this new folder](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#to-open-a-terminal-do-one-of-the-following), and type the following command to run RMG:
 
-<code>python ~/Code/RMG-Py/rmg.py input.py</code>
+<code>python-jl ~/Code/RMG-Py/rmg.py input.py</code>
 
 You’re all set. You can explore the output created in this folder by RMG. Congrats!</li>
 
