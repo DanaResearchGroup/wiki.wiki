@@ -1,11 +1,13 @@
 Checklist for entering the Group:
 
-- Get an account on Atlas (consult Alon to see if you need one)
+- Get an account on the group's servers (Atlas, Zeus, Azure, consult group members to figure out which ones you'll need)
 
-- Open a Dropbox account via the Group's license
+- Get access to the shared Dropbox folder
 
-- Make sure you're on our Slack
+- Make sure you're on our Slack workspace
 
-- Talk to Alon to get a desk and a PC. Make sure to install our software
+- Talk to Alon to get a desk and a PC
 
 - You can install GaussView6 via the Groups' license
+
+- Make sure you are added to the group's email list server
