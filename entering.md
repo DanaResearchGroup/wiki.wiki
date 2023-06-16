@@ -11,3 +11,5 @@ Checklist for entering the Group:
 - You can install GaussView6 via the Groups' license
 
 - Make sure you are added to the group's email list server
+
+- If you'll need access to the lab, take the safety training and ask for a key
