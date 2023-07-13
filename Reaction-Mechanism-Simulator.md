@@ -40,3 +40,15 @@ RMS is a package that has been developned on Julia. Therefore, when updates occu
     ```julia
     using Pkg
     Pkg.update(PackageSpec(name="ReactionMechanismSimulator",rev="main"))
+
+
+
+## Running RMS in a Jupyter Notebook
+
+See: https://julialang.github.io/IJulia.jl/stable/manual/running/
+
+In short, you need to activate the `rmg_env`, enter Julia, and call the notebook. You can use these commands:
+
+    rmge
+    julia
+    using IJulia; notebook(detached=true)
