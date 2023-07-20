@@ -8,6 +8,8 @@ Checklist for entering the Group:
 
 - Talk to Alon to get a desk and a PC
 
+- You can also ask for a webcam and noise cancelling headphones
+
 - You can install GaussView6 via the Groups' license
 
 - Make sure you are added to the group's email list server
