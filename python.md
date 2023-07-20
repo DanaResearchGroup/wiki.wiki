@@ -31,23 +31,30 @@ Make sure that you master the fundamentals first. It might be tempting to jump i
 
 ### What are the fundamentals?
 
+- Basic Syntax
 - Variables (used to store data)
+- Data types (integers, floats, binaries, lists, tuples, sets, dictionaries)
 - Operators (used to assign, compare, add values)
 - Condition statements (like `if`, `else`, and `elif` that help control the code flow)
+- Exceptions (`try` / `excepts` / `else` blocks)
 - Functions (re-usable code blocks to perform specific actions)
-- Data types (integers, floats, binaries, lists, tuples, dictionaries)
 - Loops (`for`, `while`)
 
 After understanding the fundamentals, let's move to more advanced topics.
 
 ### What are more advanced topics?
 
+- List Comprehension
+- Generators
 - Using `break` and `else` in `for` loops
-- `try` / `excepts` / `else` blocks
-- list comprehension
-- generators such as range(x), and the difference between a generator and a list
+- regex
 - Type hints
+- Decorators
 - `Class` and object-oriented programming (OOP): `self`, `__init__()`, instance variables, arguments and attributes, class inheritance
+- Data Science (NumPy, Pandas, Matplotlip, Seaborn, Scikit-learn, TensorFlow, PyTorch)
+- Recursion
+- Hash Tables
+- Lambda Functions
 
 An even more advanced topic is [Design Patterns](https://education.molssi.org/oop_and_design_patterns/). Make sure you master all of the above and gain experience coding in Python before learning Design Patterns.
 
