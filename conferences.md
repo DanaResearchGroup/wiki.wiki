@@ -50,7 +50,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 
 #### NH3
 
-- Ammonia Combustion Meeting (ACM), https://ccrc.kaust.edu.sa/docs/librariesprovider10/default-document-library/ccrc-acm-2023.pdf?sfvrsn=139355f8_2
+- Ammonia Combustion Meeting (ACM), https://ccrc.kaust.edu.sa/acm
 - Symposium on Ammonia Energy, https://ammonia-energy.sciencesconf.org/
 
 
