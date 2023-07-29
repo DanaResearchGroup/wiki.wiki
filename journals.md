@@ -66,6 +66,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 1.955
 
+- [Journal of Chemical Theory and Computation](https://pubs.acs.org/journal/jctcce): new theories, methodology in quantum electronic structure, molecular dynamics, and statistical mechanics and/or their important applications. IF: 5.5
+
 - [Journal of Cheminformatics](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 8.489
 
 ### Other:
