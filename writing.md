@@ -11,7 +11,9 @@ It is intended to instruct the reader and to ultimately change his or her behavi
 
 <strong>Start with an outline:</strong>
 
-Start by writing "everything" in **bullet points** for yourself, before organizing it. Write your first draft as if no one will ever read it (it shouldn't be "pretty", it's just for you). 
+Start by writing "everything" in **bullet points** for yourself, before organizing it.
+Write your first draft as if no one will ever read it (it shouldn't be "pretty", it's just for you).
+Though we should generally work with Overleaf, here's a good [Outline Template](https://www.dropbox.com/scl/fi/l6zyqyr20lc8io631d9lg/Outline.docx?rlkey=arqyhduj23n6fkopxn7xd8bdk&dl=1) in Word to get you started.
 
 
 <strong>Components of a paper:</strong>
