@@ -119,4 +119,4 @@
 
 ### Professional Development and Career Guidance
 - One of my primary goals is to make sure you are well equipped for the next stage of your career and have all of the support and connections you need. I will provide my network of connections from academia and industry to each of you. We should periodically discuss your career goals, at least once per year, to make sure you’re on the best course.
-- Graduate Students and Postdocs will be required to fill an Individual Development Plan form once a year and bring it along to an annual development meeting we will have.
+- Graduate Students and Postdocs will be required to fill an [Annual Graduate Student Mentoring Meeting Worksheet](https://www.dropbox.com/scl/fi/dq3fwgupbl8zdpm55d56y/Annual-Graduate-Student-Mentoring-Meeting-Worksheet.docx?rlkey=n7zr1escmjb9tr8jf299q6nil&dl=1) once a year and bring it along to an annual development meeting we will have.
