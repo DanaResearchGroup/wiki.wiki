@@ -23,7 +23,8 @@
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
   - [[Desktop software applications for research and writing|desktop-software]]
 - Chemistry
-  - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
+  - [[Two Dimensional Molecular Representation|Two Dimensional Molecular Representation]]
+  - [[Molecular Orbitals Visualization|Molecular Orbitals Visualization]]
 - [[Debugging|Debugging]]
 - [[Debug Configurations|Debug Configurations]]
 - [[Installing OneDrive and Microsoft Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
