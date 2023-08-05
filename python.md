@@ -23,7 +23,10 @@ If you are interested in learning Python, consider the following online resource
 
 There are also several full Python courses for beginners on Youtube:
 - [Python Tutorial - Python for Beginners](https://www.youtube.com/watch?v=_uQrJ0TkZlc)
--  [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw).
+- [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw).
+
+Here are some files with package-specific explanations and examples:
+- [numPy](https://www.dropbox.com/s/bxgnjy4whnpg8gj/NumPy_for_beginners.pdf?dl=0)
 
 ## What to learn
 
