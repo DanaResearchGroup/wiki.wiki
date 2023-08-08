@@ -8,9 +8,46 @@ How to pick the least wrong colors: https://matthewstrom.com/writing/how-to-pick
 
 ## Molecules:
 
-RMG: https://rmg.mit.edu/molecule_search
+* RMG: https://rmg.mit.edu/molecule_search
 
-SMILES Drawer: https://smilesdrawer.surge.sh/playground.html
+* SMILES Drawer: https://smilesdrawer.surge.sh/playground.html
+  
+  How to remove the image background:
+   * Save the `html` script bellow ## locally (similar versions can also be found under `use` in the website)
+   * Open the file in any editing software (Notepad++, VScode etc.)
+   * Change the SMILES according to your structure in `sd.draw()`
+   * Save and open the `html` file in a web browser, the image presented will be saved without a background
+   * If you change the SMILES again in the file, refresh your web browser version to get the updated image
+
+```
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+    <img id="imgExample" data-smiles-options="{ 'width': 400, 'height': 400 }" />
+
+    <div style="background-color: #000">
+        <svg id="svgExample" />
+    </div>
+    <script type="text/javascript" src="https://unpkg.com/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+    <script>
+        let moleculeOptions = {};
+        let reactionOptions = {};
+
+        let sd = new SmiDrawer(moleculeOptions, reactionOptions);
+        sd.draw('C1=CN=CC=C1CC', '#imgExample')
+    </script>
+</body>
+
+</html>
+```
+
+
 
 
 ## Plots in Python
