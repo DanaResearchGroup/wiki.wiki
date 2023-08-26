@@ -13,7 +13,7 @@ How to pick the least wrong colors: https://matthewstrom.com/writing/how-to-pick
 * SMILES Drawer: https://smilesdrawer.surge.sh/playground.html
   
   How to remove the image background:
-   * Save the `html` script bellow ## locally (similar versions can also be found under `use` in the website)
+   * Save the `html` script bellow locally (similar versions can also be found under `use` in the website)
    * Open the file in any editing software (Notepad++, VScode etc.)
    * Change the SMILES according to your structure in `sd.draw()`
    * Save and open the `html` file in a web browser, the image presented will be saved without a background
