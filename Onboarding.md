@@ -15,4 +15,4 @@ Below is a list of pages that will guide you through the process of setting up y
   * [RMG-Py](https://github.com/DanaResearchGroup/wiki/wiki/Install-RMGPy-(Local))
   * [ARC](https://github.com/DanaResearchGroup/wiki/wiki/Install-ARC)
   * [T3](https://github.com/DanaResearchGroup/wiki/wiki/Install-T3)
-  * VSCode
+  * [VSCode](https://github.com/DanaResearchGroup/wiki/wiki/Remote-Code%3A-VSCode)
