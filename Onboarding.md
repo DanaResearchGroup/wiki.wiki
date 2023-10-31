@@ -12,7 +12,7 @@ Below is a list of pages that will guide you through the process of setting up y
 * [Registering SSH Key](https://github.com/DanaResearchGroup/wiki/wiki/Register-SSH-Key)
 * Installing Software
   * [Mamba (Conda)](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Mamba-(Conda))
-  * RMG-Py
+  * [RMG-Py](https://github.com/DanaResearchGroup/wiki/wiki/Install-RMGPy-(Local))
   * ARC
   * T3
   * VSCode
