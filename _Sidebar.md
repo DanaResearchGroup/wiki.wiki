@@ -6,6 +6,7 @@
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
 - [[Meeting records|Meeting records]]
+- [[Onboarding|Onboarding]]
 
 ### Tools
 - Languages
