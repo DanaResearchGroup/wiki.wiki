@@ -51,8 +51,8 @@ cd ~/Code
 Now, to download RMG-Py and RMG-Database using HTTPS
 
 ```bash
-git clone git@github.com:ReactionMechanismGenerator/RMG-Py.git
-git clone git@github.com:ReactionMechanismGenerator/RMG-database.git
+git clone https://github.com/ReactionMechanismGenerator/RMG-Py.git
+git clone https://github.com/ReactionMechanismGenerator/RMG-database.git
 ```
 
 ### SSH Download
