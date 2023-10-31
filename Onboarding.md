@@ -1,0 +1,18 @@
+# Onboarding
+
+Welcome to the Research Group. This page will guide you through the process of setting up your computer for research. We will be using Linux, Git, GitHub, GitKraken, Mamba (Conda), RMG-Py, ARC, T3, and VSCode. We will also be using SSH to connect to GitHub. This will allow us to push and pull code from GitHub without having to enter our username and password every time.
+
+Below is a list of pages that will guide you through the process of setting up your computer for research:
+
+* Installing Linux
+* Updating Linux
+* Registering for GitHub
+  * Student Developer Pack
+  * GitKraken
+* Registering SSH Key
+* Installing Software
+  * Mamba (Conda)
+  * RMG-Py
+  * ARC
+  * T3
+  * VSCode
