@@ -50,6 +50,7 @@
 - [[Installing Linux|Installing-Linux]]
 - [[Updating Linux|Updating-Linux]]
 - [[GitHub Registration|GitHub-Registration]]
+- [[Register SSH Key on GitHub|Register-SSH-Key]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
