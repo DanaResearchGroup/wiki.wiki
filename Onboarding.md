@@ -4,7 +4,7 @@ Welcome to the Research Group. This page will guide you through the process of s
 
 Below is a list of pages that will guide you through the process of setting up your computer for research:
 
-* Installing Linux
+* [Installing Linux](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Linux)
 * Updating Linux
 * Registering for GitHub
   * Student Developer Pack
