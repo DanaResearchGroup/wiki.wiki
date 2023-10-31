@@ -52,6 +52,7 @@
 - [[GitHub Registration|GitHub-Registration]]
 - [[Register SSH Key on GitHub|Register-SSH-Key]]
 - [[Installing Mamba (Conda)|Installing-Mamba-(Conda)]]
+- [[Installing RMG-Py|Install-RMG%E2%80%90Py-(Local)]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
