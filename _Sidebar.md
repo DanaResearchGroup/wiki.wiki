@@ -48,6 +48,7 @@
 ### How-to's
 - [[Installations|installations]]
 - [[Installing Linux|Installing-Linux]]
+- [[Updating Linux|Updating-Linux]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
