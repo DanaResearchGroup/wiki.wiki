@@ -49,6 +49,7 @@
 - [[Installations|installations]]
 - [[Installing Linux|Installing-Linux]]
 - [[Updating Linux|Updating-Linux]]
+- [[GitHub Registration|GitHub-Registration]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
