@@ -9,7 +9,7 @@ Below is a list of pages that will guide you through the process of setting up y
 * [Registering for GitHub](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration)
   * [Student Developer Pack](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration#student-developer-pack)
   * [GitKraken](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration#gitkraken)
-* Registering SSH Key
+* [Registering SSH Key](https://github.com/DanaResearchGroup/wiki/wiki/Register-SSH-Key)
 * Installing Software
   * Mamba (Conda)
   * RMG-Py
