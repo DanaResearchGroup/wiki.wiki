@@ -54,6 +54,7 @@
 - [[Installing Mamba (Conda)|Installing-Mamba-(Conda)]]
 - [[Installing RMG-Py|Install-RMGPy-(Local)]]
 - [[Installing ARC|Install-ARC]]
+- [[Installing T3|Install-T3]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
 - Working From Home
