@@ -13,6 +13,6 @@ Below is a list of pages that will guide you through the process of setting up y
 * Installing Software
   * [Mamba (Conda)](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Mamba-(Conda))
   * [RMG-Py](https://github.com/DanaResearchGroup/wiki/wiki/Install-RMGPy-(Local))
-  * ARC
+  * [ARC](https://github.com/DanaResearchGroup/wiki/wiki/Install-ARC)
   * T3
   * VSCode
