@@ -6,9 +6,9 @@ Below is a list of pages that will guide you through the process of setting up y
 
 * [Installing Linux](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Linux)
 * [Updating Linux](https://github.com/DanaResearchGroup/wiki/wiki/Updating-Linux)
-* Registering for GitHub
-  * Student Developer Pack
-  * GitKraken
+* [Registering for GitHub](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration)
+  * [Student Developer Pack](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration#student-developer-pack)
+  * [GitKraken](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration#gitkraken)
 * Registering SSH Key
 * Installing Software
   * Mamba (Conda)
