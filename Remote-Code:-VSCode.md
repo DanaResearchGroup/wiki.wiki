@@ -8,7 +8,13 @@ VSCode is an open source software that is developed by Microsoft. It can be down
 
 Once downloaded, install the software.
 
-## Authorising SSH Connection
+## Remote Tunneling (RECOMMENDED)
+
+This is the recommended way to connect to the remote server. This will allow you to run your scripts on the remote server, but have the VSCode interface on your local machine.
+
+### Setting up Remote Tunneling
+
+## Authorising SSH Connection (DEPRECATED)
 
 #### *Windows Users*
 
