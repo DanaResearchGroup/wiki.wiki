@@ -11,7 +11,7 @@ Below is a list of pages that will guide you through the process of setting up y
   * [GitKraken](https://github.com/DanaResearchGroup/wiki/wiki/GitHub-Registration#gitkraken)
 * [Registering SSH Key](https://github.com/DanaResearchGroup/wiki/wiki/Register-SSH-Key)
 * Installing Software
-  * Mamba (Conda)
+  * [Mamba (Conda)](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Mamba-(Conda))
   * RMG-Py
   * ARC
   * T3
