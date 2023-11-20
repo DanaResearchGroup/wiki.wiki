@@ -26,7 +26,7 @@
   - [[Desktop software applications for research and writing|desktop-software]]
 - Chemistry
   - [[Two Dimensional Molecular Representation|Two Dimentional Molecular Representation]]
-  - [[Molecular Orbitals Visualization|Molecular Orbitals Visualization]]
+  - [[Additional Visualization in GaussView|Additional Visualization in GaussView]]
 - [[Debugging|Debugging]]
 - [[Debug Configurations|Debug Configurations]]
 - [[Installing OneDrive and Microsoft Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
