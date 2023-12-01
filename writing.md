@@ -51,8 +51,6 @@ What were the results of the experiment and fabrication procedures? How do your 
 The conclusions are your opportunity to say what we learned from an "airplane perspective" and what are the next steps. What do we need to do in order to develop this scientific field? And how are our results extendable to other systems? What are the shortcomings and what remains to be done? 
 </ul>
 
-Also, include a nice guide of how to write an abstract
-
 
 # Writing a paper
 
