@@ -53,6 +53,9 @@ The following is a list of interesting and relevant conferences. Websites might 
 - Ammonia Combustion Meeting (ACM), https://ccrc.kaust.edu.sa/acm
 - Symposium on Ammonia Energy, https://ammonia-energy.sciencesconf.org/
 
+#### Analysis
+
+- International Mass Spectrometry Conference (IMSC), https://www.imsc2022.com/
 
 ### Training
 - European summer school of quantum chemistry (workshop)
