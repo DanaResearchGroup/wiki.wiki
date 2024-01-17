@@ -48,6 +48,10 @@ The following is a list of interesting and relevant conferences. Websites might 
 - Machine Learning in Chemical and Materials Sciences, https://web.cvent.com/event/5e804abe-b0bb-4c3e-b5f8-94df8cd75147/websitePage:909e5fab-9e7f-4790-925f-cf49274153c4
 - International Conference on Machine Learning and AI in (bio)Chemical Engineering, https://www.ceb.cam.ac.uk/events/3rd-international-conference-machine-learning-and-ai-biochemical-engineering
 
+#### Pharma
+
+- Science of Stability (SOS), https://www.stabilityconference.com/
+
 #### NH3
 
 - Ammonia Combustion Meeting (ACM), https://ccrc.kaust.edu.sa/acm
