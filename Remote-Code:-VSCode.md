@@ -12,7 +12,42 @@ Once downloaded, install the software.
 
 This is the recommended way to connect to the remote server. This will allow you to run your scripts on the remote server, but have the VSCode interface on your local machine.
 
-### Setting up Remote Tunneling
+## Step 1: Install Remote Tunneling as a Service
+
+You will need to install the following extension on your ***office*** VSCode before proceeding:
+
+[https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server)
+
+1. Open the VSCode on the office computer
+
+2. In the VSCode Account menu, select the option **Turn on Remote Tunnel Access**, as seen in the image. You can also do this via the command pallette `(Ctrl+Shift+P)` and typing `Remote Tunneling: Turn on Remote Tunnel Access`.
+![Turn on Remote Tunnel Access via the VS Code Account menu](https://code.visualstudio.com/assets/docs/remote/tunnels/tunnel-access.png)
+
+1. It will then prompt you to select either `Turn on for this Session` or `Install as a Service`. Select the latter.
+
+4. You will be prompted to sign in with your GitHub account. This is necessary to authenticate the service. Once you have signed in, you will be able to access your VSCode from anywhere.
+![img](https://code.visualstudio.com/assets/docs/remote/tunnels/tunneling-enabled.png)
+
+## Step 2: Accessing VSCode from Home
+
+You will need to install the following extension on your ***home*** VSCode before proceeding:
+
+[https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server)
+
+1. Open the VSCode on your home computer
+
+2. Open the command pallette `(Ctrl+Shift+P)` and type `Remote Tunneling: Connect to Remote Server`. You will be prompted to sign in with your GitHub account. This is necessary to authenticate the service.
+![img](https://microsoft.github.io/vscode-remote-release/images/remote-tunnels-connect.png)
+
+3. You will then be prompted log into GitHub and will get a list of available tunnels to connect to. Select the tunnel that corresponds to your office computer.
+![img](https://microsoft.github.io/vscode-remote-release/images/remote-tunnels-select-tunnel.png)
+
+4. After selecting the tunnel, the window will reload to connect to the remote machine.  Note the remote indicator in the bottom left corner of the window.
+![img](https://microsoft.github.io/vscode-remote-release/images/remote-tunnels-connected.png)
+
+5. You can also open a tunnel using the `Remote Explorer` view. This will show you all the available tunnels and you can connect to them from there.
+![img](https://microsoft.github.io/vscode-remote-release/images/remote-tunnels-explorer.png)
+
 
 ## Authorising SSH Connection (DEPRECATED)
 
