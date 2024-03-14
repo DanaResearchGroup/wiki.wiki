@@ -9,13 +9,16 @@ Let's say you have a molecule Butane:
 
 Smiles: CCCC
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="bgFTRpN" data-context="false" ><a href="//imgur.com/bgFTRpN"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+![](https://i.imgur.com/bgFTRpN.jpg)
 
 Here there are 4 atoms (nodes) and 3 bonds (edges).
 
 However, we must consider that bond traversing includes forwards and backwards, thus there are ***6*** bonds to be considered.
 
 Annotating them in regards to the python package DeepChem, the annotation would be as follows for the nodes:
+
+![](https://i.imgur.com/mMKwQ2G.jpg)
 
 As you can see, a linear direction is assumed, and the first node is 0. The second node will be the max number of nodes, therefore 3 in this case (assuming counting starts at 0 [Python indexes at 0]). Then node after this will begin from 1, and then the subsequent node is 2.
 
