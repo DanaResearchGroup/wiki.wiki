@@ -50,11 +50,11 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Energy Conversion and Management](https://www.journals.elsevier.com/energy-conversion-and-management): interdisciplinary and original research on all important energy topics. IF: 11.533
 
-- [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: N/A (young)
+- [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: 3.5
 
 ### Chemical Engineering:
 
-- [Digital Chemical Engineering](https://www.sciencedirect.com/journal/digital-chemical-engineering): publishing new and novel interdisciplinary research across the domains of chemical engineering and digital sciences and technologies. interface between chemical engineering and digitalization related disciplines. contributions that advance the knowledge on data science, machine learning and computational sciences to tackle chemical engineering problems. The journal also publishes bespoke solutions and best practices for digital methodologies with a clear application background in the broad sense of chemical engineering, including materials, catalysis, processes, reactors, systems and society. IF: N/A (young)
+- [Digital Chemical Engineering](https://www.sciencedirect.com/journal/digital-chemical-engineering): publishing new and novel interdisciplinary research across the domains of chemical engineering and digital sciences and technologies. interface between chemical engineering and digitalization related disciplines. contributions that advance the knowledge on data science, machine learning and computational sciences to tackle chemical engineering problems. The journal also publishes bespoke solutions and best practices for digital methodologies with a clear application background in the broad sense of chemical engineering, including materials, catalysis, processes, reactors, systems and society. IF: 1.1
 
 - [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): An interdisciplinary journal reporting cutting-edge research focused on enhancing the understanding and efficiency of reactions. The interface where fundamental molecular chemistry meets chemical engineering and technology. IF: 3.9
 
