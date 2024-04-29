@@ -30,6 +30,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Journal of Molecular Liquids](https://www.sciencedirect.com/journal/journal-of-molecular-liquids/): Ionic liquids. IF: 6.633
 
+- [Computational and Theoretical Chemistry](https://www.sciencedirect.com/journal/computational-and-theoretical-chemistry): computational and theoretical chemistry including those that deal with problems of structure, properties, energetics, weak interactions, reaction mechanisms, catalysis, and reaction rates involving atoms, molecules, clusters, surfaces, and bulk matter. IF: 2.8
+
 ### Physical chemistry:
 
 - [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
@@ -46,7 +48,7 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF: 3.757
 
-- [Fuel](https://www.journals.elsevier.com/fuel): Science and Technology of Fuel and Energy. IF: 6.609
+- [Fuel](https://www.journals.elsevier.com/fuel): Science and Technology of Fuel and Energy. IF: 7.4
 
 - [Fuel Communications](https://www.journals.elsevier.com/fuel-communications) (JFUECO): The sister journal of Fuel. IF: N/A (young)
 
@@ -54,11 +56,15 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: 3.5
 
+- [International Journal of Hydrogen Energy](https://www.sciencedirect.com/journal/international-journal-of-hydrogen-energy): new ideas, technology developments and research results in the field of Hydrogen Energy. IF: 7.2
+
 ### Chemical Engineering:
 
 - [Digital Chemical Engineering](https://www.sciencedirect.com/journal/digital-chemical-engineering): publishing new and novel interdisciplinary research across the domains of chemical engineering and digital sciences and technologies. interface between chemical engineering and digitalization related disciplines. contributions that advance the knowledge on data science, machine learning and computational sciences to tackle chemical engineering problems. The journal also publishes bespoke solutions and best practices for digital methodologies with a clear application background in the broad sense of chemical engineering, including materials, catalysis, processes, reactors, systems and society. IF: 1.1
 
 - [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): An interdisciplinary journal reporting cutting-edge research focused on enhancing the understanding and efficiency of reactions. The interface where fundamental molecular chemistry meets chemical engineering and technology. IF: 3.9
+
+- [Chemical Engineering Science](https://www.sciencedirect.com/journal/chemical-engineering-science): Science of Chemical Engineering. IF: 4.7
 
 ### Cheminformatics
 
