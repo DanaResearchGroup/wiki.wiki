@@ -61,6 +61,10 @@ The following is a list of interesting and relevant conferences. Websites might 
 
 - International Mass Spectrometry Conference (IMSC), https://www.imsc2022.com/
 
+#### SAF
+
+- International Conference on Stability, Handling and Use of Liquid Fuels (IASH), https://www.iash.net/2024-call-for-abstracts
+
 ### Training
 - European summer school of quantum chemistry (workshop)
 - Combustion summer school at Princeton University (workshop)
