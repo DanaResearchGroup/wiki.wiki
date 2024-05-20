@@ -52,6 +52,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Fuel Communications](https://www.journals.elsevier.com/fuel-communications) (JFUECO): The sister journal of Fuel. IF: N/A (young)
 
+- [Energy & Fuels](https://pubs.acs.org/journal/enfuem): Science and application domains of energy and fuels, particularly those in the disciplines of chemical engineering and applied chemistry. IF: 5.3
+
 - [Energy Conversion and Management](https://www.journals.elsevier.com/energy-conversion-and-management): interdisciplinary and original research on all important energy topics. IF: 11.533
 
 - [Applications in Energy and Combustion Science](https://www.journals.elsevier.com/applications-in-energy-and-combustion-science): applications using combustion and other forms of chemical energy conversion. IF: 3.5
