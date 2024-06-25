@@ -1,3 +1,5 @@
+# GaussView
+
 Gaussian has two additional standalone tools that can be used for further molecular analysis of a Gaussian optimization output: **[Formchk](https://gaussian.com/formchk/)** and **[Cubegen](https://gaussian.com/cubegen/)**. These are included in Gaussian installation and should therefore be ran on the servers.
 
 **Formchk** converts the checkpoint file generated during a Gaussian job to a text version of the file, which can then be loaded into GaussView.
@@ -30,3 +32,15 @@ Additional information can be found [here](https://www.somewhereville.com/2014/0
 To visualize the electron density, open the total density cube file in GaussView. Go to _Results_ ->  _Surfaces/Contours_. Under _Cube Actions_, you will see the loaded cube. Make sure it's marked, and under _Surface Actions_ choose _New Surface_. This will show the total density calculated. Hide it by clicking again on _Surface Actions_ and choosing _Hide Surface_. In the next step, load the ESP Cube file, and under _Surface Actions_ choose _New Mapped Surface_. Make sure the correct Cube is chosen, i.e., ESP.<br>
 To see the molecule and the surface together, go to _View_ -> _Display Format_ -> _Surface_, and change the format to transparent. <br>
 Additional information can be found [here](https://www.youtube.com/watch?v=DnmOk-COssQ) and [here](https://www.cup.uni-muenchen.de/ch/compchem/pop/mep1.html).
+
+# PyMOL
+
+See https://pymol.org/
+
+# ChemCraft
+
+See https://chemcraftprog.com/
+
+# QuteMol
+
+See https://qutemol.sourceforge.net/
