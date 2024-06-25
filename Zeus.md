@@ -47,6 +47,10 @@ zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
 GPU nodes:  gpu_v100_q
 Each GPU node contains 40 CPU cores, 4 Tesla V100 graphical cards and 378 GB RAM
 
+# Misc
+
+To check your disk quota on PBS do: `quota -vs`
+
 # More info
 
 find detailed information  regarding ZEUS cluster at the following web-page:  https://cis.technion.ac.il/en/hpc-cluster/
