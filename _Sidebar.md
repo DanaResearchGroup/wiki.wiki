@@ -25,11 +25,11 @@
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
   - [[Desktop software applications for research and writing|desktop-software]]
 - Chemistry
-  - [[Two Dimensional Molecular Representation|Two Dimentional Molecular Representation]]
-  - [[Additional Visualization in GaussView|Additional Visualization in GaussView]]
+  - [[Two Dimensional Molecular Representation|Two Dimensional Molecular Representation]]
+  - [[Molecular Visualization|Molecular Visualization]]
 - [[Debugging|Debugging]]
 - [[Debug Configurations|Debug Configurations]]
-- [[Installing OneDrive and Microsoft Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
+- [[Installing OneDrive and MS Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
 
