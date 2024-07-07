@@ -4,4 +4,5 @@ In order to work on the latest version of Cantera follow the guidelines to insta
 - `conda activate cantera_env`
 - `conda install-c cantera cantera`
 - answer- `yes`
+- `conda install jupyter matplotlib numpy pandas`
  
