@@ -34,15 +34,15 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 ### Physical chemistry:
 
-- [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.781
+- [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.7
 
 - [The Journal of Physical Chemistry B](https://pubs.acs.org/journal/jpcbfk) (JPCB): Publishes experimental, theoretical and computational research in the area of biophysics, biochemistry, biomaterials, and soft matter. IF: 2.991
 
 - [The Journal of Physical Chemistry C](https://pubs.acs.org/journal/jpccck) (JPCC): Publishes experimental, theoretical and computational research on the physical chemistry of nano, low-dimensional and bulk materials; chemical transformations at interfaces; and energy conversion and storage. IF: 4.126
 
-- [Physical Chemistry Chemical Physics](https://www.rsc.org/journals-books-databases/about-journals/pccp/) (PCCP): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 3.676
+- [Physical Chemistry Chemical Physics](https://www.rsc.org/journals-books-databases/about-journals/pccp/) (PCCP): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 2.9
 
-- [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641) (CPC): Bridging the gap between chemistry and physics. IF: 3.102
+- [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641) (CPC): Bridging the gap between chemistry and physics. IF: 2.3
 
 ### Energy:
 
