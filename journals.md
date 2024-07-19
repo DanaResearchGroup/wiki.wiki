@@ -44,6 +44,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641) (CPC): Bridging the gap between chemistry and physics. IF: 2.3
 
+- [The Journal of Chemical Physics](https://pubs.aip.org/aip/jcp) (JCP): modern chemical physics and physical chemistry, including theoretical methods and algorithms. IF: 3.1
+
 ### Energy:
 
 - [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF: 3.757
