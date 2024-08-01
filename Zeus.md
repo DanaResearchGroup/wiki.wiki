@@ -40,6 +40,7 @@ You can submit PBS jobs on Zeus to following public queues defined on 24 compute
 - zeus_new_q   (72 h)
 - zeus_long_q  (168 h)
 - mafat_new_q  (3600 h)
+- alon_q  (3600 h)
 
 Each compute node contains 80 core-threads and 378 GB RAM.
 zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
