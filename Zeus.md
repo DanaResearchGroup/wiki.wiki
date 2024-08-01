@@ -44,6 +44,7 @@ You can submit PBS jobs on Zeus to following public queues defined on 24 compute
 
 Each compute node contains 80 core-threads and 378 GB RAM.
 zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
+alon_q is defined with 1.5 TB memory on each node.
 
 GPU nodes:  gpu_v100_q
 Each GPU node contains 40 CPU cores, 4 Tesla V100 graphical cards and 378 GB RAM
