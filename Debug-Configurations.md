@@ -9,9 +9,9 @@
             "name": "Python: RMG_Input",
             "type": "python",
             "request": "launch",
-            "program": "~/Code/RMG-Py/rmg.py",
+            "program": "${userHome}/Code/RMG-Py/rmg.py",
             "console": "integratedTerminal",
-            "python": "/${env:HOME}/mambaforge/envs/rmg_env/bin/python",
+            "python": "${userHome}/mambaforge/envs/rmg_env/bin/python",
             "justMyCode": false,
             "args": ["${input:pickDir}/input.yml"]
         },
@@ -19,9 +19,9 @@
             "name": "Python: ARC_Input",
             "type": "python",
             "request": "launch",
-            "program": "~/Code/ARC/ARC.py",
+            "program": "${userHome}/Code/ARC/ARC.py",
             "console": "integratedTerminal",
-            "python": "/${env:HOME}/mambaforge/envs/arc_env/bin/python",
+            "python": "${userHome}/mambaforge/envs/arc_env/bin/python",
             "justMyCode": false,
             "args": ["${input:pickDir}/input.yml"]
         },
@@ -31,7 +31,7 @@
             "request": "launch",
             "program": "${input:pickTestARC}",
             "console": "integratedTerminal",
-            "python": "/${env:HOME}/mambaforge/envs/arc_env/bin/python",
+            "python": "${userHome}}/mambaforge/envs/arc_env/bin/python",
             "justMyCode": false,
         },
         {
@@ -40,7 +40,7 @@
             "request": "launch",
             "program": "~/Code/RMG-Py/rmg.py",
             "console": "integratedTerminal",
-            "python": "/${env:HOME}/mambaforge/envs/t3_env/bin/python",
+            "python": "${userHome}/mambaforge/envs/t3_env/bin/python",
             "justMyCode": true,
             "args": ["-p","${input:pickDir}/input.py"]
         },
@@ -50,7 +50,7 @@
             "request": "launch",
             "program": "${input:pickTestT3}",
             "console": "integratedTerminal",
-            "python": "/${env:HOME}/mambaforge/envs/t3_env/bin/python",
+            "python": "${userHome}/mambaforge/envs/t3_env/bin/python",
             "justMyCode": true,
         }
     ],
@@ -64,7 +64,7 @@
                 "display": "fileName",
                 "description": "Subdirectory to process",
                 "showDirs": true,
-                "fromFolder":{"fixed":"/${env:HOME}/Code/runs/"}
+                "fromFolder":{"fixed":"${userHome}/"}
             }
         },
         {
@@ -76,7 +76,7 @@
                 "display": "fileName",
                 "description": "Choose a test to run",
                 "showFiles": true,
-                "fromFolder":{"fixed":"/${env:HOME}/Code/ARC/arc"}
+                "fromFolder":{"fixed":"${userHome}/Code/ARC/arc"}
             }
         },
         {
@@ -88,7 +88,7 @@
                 "display": "fileName",
                 "description": "Choose a test to run",
                 "showFiles": true,
-                "fromFolder":{"fixed":"/${env:HOME}/Code/T3/"}
+                "fromFolder":{"fixed":"${userHome}/Code/T3/"}
             }
         }
     ]
