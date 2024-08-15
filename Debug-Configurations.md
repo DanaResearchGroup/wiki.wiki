@@ -31,7 +31,7 @@
             "request": "launch",
             "program": "${input:pickTestARC}",
             "console": "integratedTerminal",
-            "python": "${userHome}}/mambaforge/envs/arc_env/bin/python",
+            "python": "${userHome}/mambaforge/envs/arc_env/bin/python",
             "justMyCode": false,
         },
         {
