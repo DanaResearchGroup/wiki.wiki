@@ -56,6 +56,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 
 - Ammonia Combustion Meeting (ACM), https://ccrc.kaust.edu.sa/acm
 - Symposium on Ammonia Energy, https://ammonia-energy.sciencesconf.org/
+- Munich Hydrogen Symposium, https://www.events.tum.de/frontend/index.php?sub=191
 
 #### Analysis
 
