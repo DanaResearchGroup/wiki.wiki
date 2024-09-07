@@ -105,16 +105,18 @@ In our group we primarily use **Molpro** and **Orca** for multireferecne computa
 ### How Molpro Understands the Active Space
 In Molpro, you specify the active space in the **CASSCF section** using keywords like `occ`, `closed`, and `active`.
 These correspond to the number of occupied orbitals, closed (doubly occupied) orbitals, and active orbitals, respectively.
+See [docs here](https://www.molpro.net/manual/doku.php?id=the_mcscf_program_multi).
 
 - **occ**: The occupied orbitals, referring to all orbitals that may be occupied in any configuration (does not care whether they are doubly occupied or less than that).
 - **closed**: Doubly occupied orbitals in all configurations. This means that `occ` - `closed` = the number of **active** orbitals (the number of active orbitals are not directly specified, they are derived from `occ` and `closed`).
-- **frozen**: Similar to `closed`, but these orbitals are not further optimized (their MO coefficients will be kept fixed). Used in CASSCF, not in MRCI (since MRCI does not optimize orbitals anyway).
-- **core**: Similar to `closed`, but excitations in MRCI are only considered from `closed`, not from `core`. In other words: `closed` orbitals are only doubly occupied in the reference space but may have different occupations in the external configurations, while `core` orbitals are doubly occupied in both, the reference space and external configurations.
+- **frozen** (use for CASSCF): Similar to `closed`, but these orbitals are not further optimized (their MO coefficients will be kept fixed). Used in CASSCF, not in MRCI (since MRCI does not optimize orbitals anyway).
+- **core** (use for MRCI): Similar to `closed`, but excitations in MRCI are only considered from `closed`, not from `core`. In other words: `closed` orbitals are only doubly occupied in the reference space but may have different occupations in the external configurations, while `core` orbitals are doubly occupied in both, the reference space and external configurations.
 
 Note: `occ` includes all `closed` orbitals. Thus we always have `core`/`frozen` <= `closed` <= `occ` <= total number of orbitals.
 
 
-The figure below ([source](https://chemistry.stackexchange.com/questions/103083/molpro-simple-explanation-of-occ-core-frozen-and-closed-orbitals)) show the MRCI case. The curved arrows to the left indicate considered (black) and neglected (red) external excitations into the virtual orbital space. For CASSCF, replace `core` with `frozen`.
+The figure below ([source](https://chemistry.stackexchange.com/questions/103083/molpro-simple-explanation-of-occ-core-frozen-and-closed-orbitals)) shows the MRCI case. The curved arrows to the left indicate considered (black) and neglected (red) external excitations into the virtual orbital space.
+For CASSCF, replace `core` with `frozen`.
 The picture shows only excitations into the virtual space. But in principle you could also have excitations from closed to active orbitals.
 
 ![1Onre](https://github.com/user-attachments/assets/77ad6863-4bc3-4e72-89f6-eb32fb0f045a)
