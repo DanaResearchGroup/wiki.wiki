@@ -131,8 +131,9 @@ Here’s an example for a Molpro input file a nitrogen atom, showing only the CA
 ```bash
 {casscf;
  wf,spin=3,charge=0;
- occ,5;       ! 5 orbitals in total are relevant (1s, 2s, 2px, 2py, 2pz)
- closed,2;    ! 2 orbitals are closed (1s², 2s²)
+ occ,2,1,1,0,1,0,0,0;       ! 5 orbitals in total are relevant (1s, 2s, 2px, 2py, 2pz)
+ closed,1,0,0,0,0,0,0,0;    ! 2 orbitals are closed (1s², 2s²)
+ state,1;                   ! specify the ground state (not an excited state)
 }
 ```
 
