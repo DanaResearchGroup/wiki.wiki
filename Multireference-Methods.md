@@ -109,8 +109,8 @@ See [docs here](https://www.molpro.net/manual/doku.php?id=the_mcscf_program_mult
 
 - **occ**: The occupied orbitals, referring to all orbitals that may be occupied in any configuration (does not care whether they are doubly occupied or less than that).
 - **closed**: Doubly occupied orbitals in all configurations. This means that `occ` - `closed` = the number of **active** orbitals (the number of active orbitals are not directly specified, they are derived from `occ` and `closed`).
-- **frozen** (use for CASSCF): Similar to `closed`, but these orbitals are not further optimized (their MO coefficients will be kept fixed). Used in CASSCF, not in MRCI (since MRCI does not optimize orbitals anyway).
-- **core** (use for MRCI): Similar to `closed`, but excitations in MRCI are only considered from `closed`, not from `core`. In other words: `closed` orbitals are only doubly occupied in the reference space but may have different occupations in the external configurations, while `core` orbitals are doubly occupied in both, the reference space and external configurations.
+- **frozen** (use for CASSCF, not for MRCI): Similar to `closed`, but these orbitals are not further optimized (their MO coefficients will be kept fixed). Used in CASSCF, not in MRCI (since MRCI does not optimize orbitals anyway).
+- **core** (use for MRCI, not CASSCF): Similar to `closed`, but excitations in MRCI are only considered from `closed`, not from `core`. In other words: `closed` orbitals are only doubly occupied in the reference space but may have different occupations in the external configurations, while `core` orbitals are doubly occupied in both, the reference space and external configurations.
 
 Note: `occ` includes all `closed` orbitals. Thus we always have `core`/`frozen` <= `closed` <= `occ` <= total number of orbitals.
 
@@ -138,3 +138,71 @@ Here’s an example for a Molpro input file a nitrogen atom, showing only the CA
 ```
 
 This active space will allow the 3 electrons to move between the 3 2p orbitals, providing a proper multireference description of the high-spin nitrogen atom.
+
+The `occ` and `closed` specification is derived from the orbitals determined by Molpro from a CC computation.
+For a nitrogen atom, Molpro specifies:
+
+     Number of core orbitals:           1 (   1   0   0   0   0   0   0   0 )
+     Number of closed-shell orbitals:   1 (   1   0   0   0   0   0   0   0 )
+     Number of active  orbitals:        3 (   0   1   1   0   1   0   0   0 )
+     Number of external orbitals:      41 (   9   7   7   3   7   3   3   2 )
+
+in the D2h symmetry of N (also determined by Molpro, e.g., reported as `Point group  D2h `) there are 8 irreducible representations (irreps).
+The occupied orbitals are the sum of the core, closed and active orbitals, so we get `occ,2,1,1,0,1,0,0,0;`.
+The closed orbitals are simply derived from the above CC output: `closed,1,0,0,0,0,0,0,0;`.
+
+A CASSCF calculation for N converged, but a CASPT2 computation didn't. A close look is needed. We can see that Molpro reports the following orbital occupancy from a CC computation:
+
+
+      NATURAL ORBITALS 
+      ================
+    
+      Orbital  Occupation    Energy    Cen Mu Typ  Coefficients
+        1.1     2.00000   -15.62112     1  1  s    0.99933
+        2.1     1.99369    -0.94587     1  2  s    0.98422
+        3.1     0.00631     0.74196     1  2  s   -1.63732    1  3  s   -0.30676    1  4  s    1.92224
+        1.2     1.00000    -0.17848     1  1  px   1.00899
+        1.3     1.00000    -0.17848     1  1  py   1.00899
+        1.5     1.00000    -0.17848     1  1  pz   1.00899
+
+This means that orbital 1.1 (1s) is doubly occupied, orbital 2.1 (2s) is nearly doubly occupied, orbital 3.1 has a minor occupancy but needs to be considered, and orbitals 1.2, 1.3, and 1.5 (px, py, pz) are each occupied with a single electron. Overall, we should consider 6, not 5, occupied orbitals.
+We should therefore add another occupied orbital.
+We will add 1 orbital to the Ag​ irrep (the first symmetry) because it often contains core or valence orbitals (like the nitrogen 2s or 2p orbitals), and expanding the active space in this irrep provides more flexibility for electron correlation in a quartet state.
+
+This would be the correct input file for a CASPT2 (RS2c) computation in Molpro for a nitrogen atom:
+
+    ***,N
+    memory,Total=8907,m;
+    
+    geometry={angstrom;
+    N       0.00000000    0.00000000    0.00000000}
+    
+    gprint,orbitals;
+    
+    basis=aug-cc-pvtz
+    
+    int;
+    
+    {hf;
+     maxit,999;
+     wf,spin=3,charge=0;}
+    
+    {mp2;
+     wf,spin=3,charge=0;}
+    
+    {casscf;
+     maxit,999;
+     wf,spin=3,charge=0;
+     occ,3,1,1,0,1,0,0,0;
+     closed,1,0,0,0,0,0,0,0;
+     state,1;
+    }
+
+    {rs2c;
+     maxit,999;
+     wf,spin=3,charge=0;
+    }
+    
+    ---;
+
+
