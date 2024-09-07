@@ -150,6 +150,7 @@ For a nitrogen atom, Molpro specifies:
 in the D2h symmetry of N (also determined by Molpro, e.g., reported as `Point group  D2h `) there are 8 irreducible representations (irreps).
 The occupied orbitals are the sum of the core, closed and active orbitals, so we get `occ,2,1,1,0,1,0,0,0;`.
 The closed orbitals are simply derived from the above CC output: `closed,1,0,0,0,0,0,0,0;`.
+(BTW, [Willock](https://onlinelibrary.wiley.com/doi/book/10.1002/9780470747414) is a good sources to learn about molecular symmetry.)
 
 A CASSCF calculation for N converged, but a CASPT2 computation didn't. A close look is needed. We can see that Molpro reports these active orbitals: `3 (   0   1   1   0   1   0   0   0 )`, where no Ag (1st symmetry) orbital is suggested to be active.
 We should therefore add another active orbital.
