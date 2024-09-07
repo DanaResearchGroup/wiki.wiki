@@ -110,10 +110,10 @@ These correspond to the number of occupied orbitals, closed (doubly occupied) or
 - **closed**: Number of doubly occupied orbitals (not included in the active space, this is part of `occ`, so `occ >= `closed`).
 - **active**: Number of orbitals in the active space.
 
-For example, if you specify `occ=5`, `closed=2`, and `active=3` for a nitrogen atom:
+For example, if you specify `occ=5`, `closed=2`, you'll get 3 active electrons for a nitrogen atom:
 - You are saying that there are 5 occupied orbitals in total.
 - Out of these, 2 orbitals (the 1s² and 2s² orbitals) are **doubly occupied** and not included in the active space.
-- The remaining 3 orbitals (the 2p orbitals) are in the active space.
+- The remaining 3 orbitals (the 2p orbitals) are in the active space. We don't specify this explicitly, it is derived from the total number of electrons and the `occ`, `closed` definitions.
 
 Here’s an example for a Molpro input file a nitrogen atom, showing only the CASSCF part (below are examples of complete input files):
 ```bash
@@ -121,7 +121,6 @@ Here’s an example for a Molpro input file a nitrogen atom, showing only the CA
  wf,spin=3,charge=0;
  occ,5;       ! 5 orbitals in total are relevant (1s, 2s, 2px, 2py, 2pz)
  closed,2;    ! 2 orbitals are closed (1s², 2s²)
- active,3;    ! 3 orbitals active (the 2p orbitals)
 }
 ```
 
