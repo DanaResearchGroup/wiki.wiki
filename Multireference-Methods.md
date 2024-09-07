@@ -151,22 +151,8 @@ in the D2h symmetry of N (also determined by Molpro, e.g., reported as `Point gr
 The occupied orbitals are the sum of the core, closed and active orbitals, so we get `occ,2,1,1,0,1,0,0,0;`.
 The closed orbitals are simply derived from the above CC output: `closed,1,0,0,0,0,0,0,0;`.
 
-A CASSCF calculation for N converged, but a CASPT2 computation didn't. A close look is needed. We can see that Molpro reports the following orbital occupancy from a CC computation:
-
-
-      NATURAL ORBITALS 
-      ================
-    
-      Orbital  Occupation    Energy    Cen Mu Typ  Coefficients
-        1.1     2.00000   -15.62112     1  1  s    0.99933
-        2.1     1.99369    -0.94587     1  2  s    0.98422
-        3.1     0.00631     0.74196     1  2  s   -1.63732    1  3  s   -0.30676    1  4  s    1.92224
-        1.2     1.00000    -0.17848     1  1  px   1.00899
-        1.3     1.00000    -0.17848     1  1  py   1.00899
-        1.5     1.00000    -0.17848     1  1  pz   1.00899
-
-This means that orbital 1.1 (1s) is doubly occupied, orbital 2.1 (2s) is nearly doubly occupied, orbital 3.1 has a minor occupancy but needs to be considered, and orbitals 1.2, 1.3, and 1.5 (px, py, pz) are each occupied with a single electron. Overall, we should consider 6, not 5, occupied orbitals.
-We should therefore add another occupied orbital.
+A CASSCF calculation for N converged, but a CASPT2 computation didn't. A close look is needed. We can see that Molpro reports these active orbitals: `3 (   0   1   1   0   1   0   0   0 )`, where no Ag (1st symmetry) orbital is suggested to be active.
+We should therefore add another active orbital.
 We will add 1 orbital to the Ag​ irrep (the first symmetry) because it often contains core or valence orbitals (like the nitrogen 2s or 2p orbitals), and expanding the active space in this irrep provides more flexibility for electron correlation in a quartet state.
 
 This would be the correct input file for a CASPT2 (RS2c) computation in Molpro for a nitrogen atom:
