@@ -42,6 +42,12 @@ You can submit PBS jobs on Zeus to following public queues defined on 24 compute
 - mafat_new_q  (3600 h)
 - alon_q  (3600 h)
 
+We have three nodes, each with 384 CPUs and 1.5 GB RAM, all three belong to alon_q
+More nodes with similar specs are available on mafat_q
+We pay per CPU hour for all queues other than alon_q and mafat_q which are free for our group. But this does not mean we shouldn't use the other queues to avoid putting too much pressure on our queue.
+
+Group members should use up to 200 CPUs simultaneously on alon_q, if you need more resources try using other queues to be considerate and share the server. If you have a large campaign and you need more resources from alon_q, notify about it in advance on Slack under #servers channel with an estimation of how many CPUs you'll be using and the expected duration.
+
 Each compute node contains 80 core-threads and 378 GB RAM.
 zeus_new_q is defined on six nodes with 128 core-threads and 1 TB memory each.
 alon_q is defined with 1.5 TB memory on each node.
