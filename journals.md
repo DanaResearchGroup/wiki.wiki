@@ -46,7 +46,7 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [The Journal of Chemical Physics (Q1)](https://pubs.aip.org/aip/jcp) (JCP): modern chemical physics and physical chemistry, including theoretical methods and algorithms. IF: 3.1
 
-- [The Journal of Physical Chemistry Letters(Q1)](https://pubs.acs.org/journal/jpclcd): new and original experimental and theoretical basic research of interest to physical chemists, biophysical chemists, chemical physicists, physicists, material scientists, and engineers.. IF: 5.3
+- [The Journal of Physical Chemistry Letters (Q1)](https://pubs.acs.org/journal/jpclcd): new and original experimental and theoretical basic research of interest to physical chemists, biophysical chemists, chemical physicists, physicists, material scientists, and engineers.. IF: 5.3
 
 ### Energy:
 
