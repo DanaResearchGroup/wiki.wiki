@@ -44,7 +44,9 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [ChemPhysChem](https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641) (CPC): Bridging the gap between chemistry and physics. IF: 2.3
 
-- [The Journal of Chemical Physics](https://pubs.aip.org/aip/jcp) (JCP): modern chemical physics and physical chemistry, including theoretical methods and algorithms. IF: 3.1
+- [The Journal of Chemical Physics (Q1)](https://pubs.aip.org/aip/jcp) (JCP): modern chemical physics and physical chemistry, including theoretical methods and algorithms. IF: 3.1
+
+- [The Journal of Physical Chemistry Letters(Q1)](https://pubs.acs.org/journal/jpclcd): new and original experimental and theoretical basic research of interest to physical chemists, biophysical chemists, chemical physicists, physicists, material scientists, and engineers.. IF: 5.3
 
 ### Energy:
 
@@ -82,9 +84,10 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Molecular Informatics](https://onlinelibrary.wiley.com/journal/18681751): molecular aspects of bio/cheminformatics and computer-assisted molecular design. IF: 1.955
 
-- [Journal of Chemical Theory and Computation](https://pubs.acs.org/journal/jctcce): new theories, methodology in quantum electronic structure, molecular dynamics, and statistical mechanics and/or their important applications. IF: 5.5
 
-- [Journal of Cheminformatics](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 8.489
+- [Journal of Chemical Theory and Computation (Q1)](https://pubs.acs.org/page/jctcce/about.html): new theories, methodology in quantum electronic structure, molecular dynamics, and statistical mechanics and/or their important applications. IF: 5.7
+
+- [Journal of Cheminformatics (Q1)](https://jcheminf.springeropen.com/): open access journal publishing original peer-reviewed research in all aspects of cheminformatics and molecular modelling, inc.: chemical information systems, software and databases, molecular modelling, chemical structure representations and their use in structure, substructure, and similarity searching of chemical substance and chemical reaction databases, computer and molecular graphics, computer-aided molecular design, expert systems, data mining techniques. IF: 8.489
 
 ### Other:
 
