@@ -95,6 +95,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Computer Physics Communications](https://www.journals.elsevier.com/computer-physics-communications): Research papers and application software in the broad field of computational physics. IF: 4.717
 
+- [Digital Discovery](https://pubs.rsc.org/en/journals/journalissues/dd): Top research at the intersection of chemistry, materials science and biotechnology with topics related to machine learning and high-throughput computational and experimental screening in order to accelerate the process of scientific discovery. IF: 6.2
+
 ### Pharmaceutical:
 
 - [Molecular Pharmaceutics](https://pubs.acs.org/journal/mpohbp): Publishes the results of original research that contributes significantly to the molecular mechanistic understanding of drug delivery and drug delivery systems. IF: 4.939
