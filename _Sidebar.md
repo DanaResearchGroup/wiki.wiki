@@ -58,6 +58,7 @@
 - [[Installing T3|Install-T3]]
 - [[Cantera Update|Cantera Update]]
 - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
+- [[Installing Gaussian16 Locally|Installing Gaussian16 Locally]]
 - Working From Home
   - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
   - [[Windows Alias|Windows Powershell Alias]]
