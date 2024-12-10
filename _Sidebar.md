@@ -1,5 +1,7 @@
 #### [[Home|Home]]
 
+***
+
 ### Group Guide
 - [[Welcome|Welcome]]
 - [[Culture and Values|culture]]
@@ -7,7 +9,7 @@
 - [[Conferences|conferences]]
 - [[Meeting records|Meeting records]]
 - [[Onboarding|Onboarding]]
-
+***
 ### Tools
 - Languages
   - [[Python|python]]
@@ -32,7 +34,7 @@
 - [[Installing OneDrive and MS Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
-
+***
 ### Theory
 - [[Quantum Mechanics|QM]]
 - [[Statistical Mechanics|Statmech]]
@@ -45,33 +47,34 @@
 - [[Atom and Bond Mapping|Atom And Bond Mapping]]
 - [[Weave Model|Weave Model]]
 - [[DMPNN Model|DMPNN Model]]
-
+***
 ### How-to's
 - [[Installations|installations]]
-- [[Installing Linux|Installing-Linux]]
-- [[Updating Linux|Updating-Linux]]
-- [[GitHub Registration|GitHub-Registration]]
-- [[Register SSH Key on GitHub|Register-SSH-Key]]
-- [[Installing Mamba (Conda)|Installing-Mamba-(Conda)]]
-- [[Installing RMG-Py|Install-RMGPy-(Local)]]
-- [[Installing ARC|Install-ARC]]
-- [[Installing T3|Install-T3]]
-- [[Cantera Update|Cantera Update]]
-- [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
-- [[Installing Gaussian16 Locally|Installing Gaussian16 Locally]]
+- Linux
+  - [[Installing Linux|Installing-Linux]]
+  - [[Updating Linux|Updating-Linux]]
+  - [[GitHub Registration|GitHub-Registration]]
+  - [[Register SSH Key on GitHub|Register-SSH-Key]]
+  - [[Installing Mamba (Conda)|Installing-Mamba-(Conda)]]
+  - [[Installing RMG-Py|Install-RMGPy-(Local)]]
+  - [[Installing ARC|Install-ARC]]
+  - [[Installing T3|Install-T3]]
+  - [[Cantera Update|Cantera Update]]
+  - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
+  - [[Installing Gaussian16 Locally|Installing Gaussian16 Locally]]
 - Working From Home
   - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
   - [[Windows Alias|Windows Powershell Alias]]
   - [[Access Server and Office Drives|Access Server and Office Drives]]
   - [[Remote Code: VSCode|Remote Code: VSCode]]
-
+***
 ### Dissemination
 - [[Writing|writing]]
 - [[Journals|journals]]
 - [[Conferences|conferences]]
 - [[Graphics|graphics]]
 - [[Posters|posters]]
-
+***
 ### Check lists
 - [[Entering|entering]]
 - [[Departing|departing]]
