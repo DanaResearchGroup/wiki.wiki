@@ -97,10 +97,12 @@ Now, you will be installing the Python environment for RMG-Py, and it is named `
 In your command-line shell, enter the following:
 
 ```bash
+sed -i 's/^  - rmg::symmetry$/  - connie::symmetry/' environment.yml
 mamba env create -f environment.yml
 ```
+The reason we are doing `sed` command is because Zeus does not have the necessary packages for the most up-to-date `symmetry` so we need to acquire the older version that is still supported on Zeus
 
-Once the environement, `rmg_env` has been installed (this can take some time, so please be patient), you will need to activate the environment
+Once the environment, `rmg_env` has been installed (this can take some time, so please be patient), you will need to activate the environment
 
 ```bash
 conda activate rmg_env
@@ -118,7 +120,7 @@ If these commands return an error due to being unable to find the conda/mamba co
 After the activation of the RMG environment, `conda activate rmg_env`, you will need to compile RMG. You will need to be in the RMG-Py folder to run the next command:
 
 ```bash
-make
+make -j$(nproc)
 ```
 
 Again, this is a time consuming process so please be patient.
@@ -156,7 +158,7 @@ wget https://github.com/madler/zlib/archive/refs/tags/v1.2.9.tar.gz
 tar -zxvf v1.2.9.tar.gz
 cd zlib-1.2.9
 ./configure --prefix=/home/<USERNAME>/bin/
-make
+make -j$(nproc)
 make install
 export LD_LIBRARY_PATH=/home/<USERNAME>/bin/lib:$LD_LIBRARY_PATH
 export LD_PRELOAD=/home/<USERNAME>/bin/lib/libz.so.1.2.9:$LD_PRELOAD
