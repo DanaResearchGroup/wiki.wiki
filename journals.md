@@ -32,6 +32,8 @@ Below is a list of journals that are interesting/relevant for our group. Feel fr
 
 - [Computational and Theoretical Chemistry](https://www.sciencedirect.com/journal/computational-and-theoretical-chemistry): computational and theoretical chemistry including those that deal with problems of structure, properties, energetics, weak interactions, reaction mechanisms, catalysis, and reaction rates involving atoms, molecules, clusters, surfaces, and bulk matter. IF: 2.8
 
+- [Chemistry - Methods](https://chemistry-europe.onlinelibrary.wiley.com/journal/26289725): Focusing on innovative research on methods development. IF: 3.6
+
 ### Physical chemistry:
 
 - [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh) (JPCA): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF: 2.7
