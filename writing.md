@@ -45,7 +45,11 @@ A justification of why you did what you did. If this part isn't mentioned explic
 
  
 <li><strong>Results and Discussion:</strong></li> 
-What were the results of the experiment and fabrication procedures? How do your results compare to the results or prediction of others? 
+What were the results of the experiment and fabrication procedures? How do your results compare to the results or prediction of others?
+Tip: try to write the 1st paragraph under the **Results & Discussion** Section with restating the research goal and briefly restating the procedure.
+The next paragraphs should have the following structure: a sentence about the motivation/reason for the specific result, the actual result obtained, your interpretation of the result.
+
+
 
  <li><strong>Conclusion:</strong></li> 
 The conclusions are your opportunity to say what we learned from an "airplane perspective" and what are the next steps. What do we need to do in order to develop this scientific field? And how are our results extendable to other systems? What are the shortcomings and what remains to be done? 
