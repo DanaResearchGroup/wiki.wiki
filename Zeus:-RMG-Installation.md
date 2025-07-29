@@ -78,7 +78,10 @@ cd ~/Code
 Finally, once those steps are complete, you can now download RMG-Py and RMG-Database using SSH
 
 ```bash
-git clone git@github.com:ReactionMechanismGenerator/RMG-Py.git
+git clone --filter=blob:none --no-checkout https://github.com/ReactionMechanismGenerator/RMG-Py.git RMG-Py
+cd RMG-Py
+git fetch --no-tags --prune origin 55464c54d1fa61b531e865682df598d33718597d
+git checkout --detach 55464c54d1fa61b531e865682df598d33718597d
 git clone git@github.com:ReactionMechanismGenerator/RMG-database.git
 ```
 
@@ -174,7 +177,7 @@ This is the most precarious part of the RMG installation.
 In your comman-line shell, do the following:
 
 ```bash
-julia -e 'using Pkg; Pkg.add(PackageSpec(name="PyCall",rev="master"));Pkg.build("PyCall");Pkg.add(PackageSpec(name="ReactionMechanismSimulator",rev="main")); using ReactionMechanismSimulator;'
+julia -e 'using Pkg; Pkg.add(PackageSpec(name="PyCall",rev="master"));Pkg.build("PyCall");Pkg.add(PackageSpec(name="ReactionMechanismSimulator",rev="8dbb07eedebaacf9b9f77081623c572d054b9a6f")); using ReactionMechanismSimulator;'
 ```
 
 Once complete, and this can take some time, enter the next following code:
