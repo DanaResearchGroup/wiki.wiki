@@ -232,6 +232,16 @@ Then once those are installed...
 cd ~/Documents
 curl -s https://raw.githubusercontent.com/adil192/loffice-365/main/installer.sh | bash -s
 ```
+### Solution 2 - Podman VM Windows (Recommended)
+
+LinOffice enables you to run Microsoft Office applications in Linux. In the background, it runs a virtual machine with Windows and Office installed which is then accessed via FreeRDP. LinOffice's aim is to be a "1-click" setup for Microsoft Office in Linux.
+
+> [!NOTE]
+> The script will install Podman, Podman-Compose, FreeRDP3, Python3 and PySide6 on your computer. If they are not available in your repo, they will be installed via Flatpak or Pip where possible.
+
+```bash
+curl -sSL https://github.com/eylenburg/linoffice/raw/refs/heads/main/quickstart.sh -o quickstart.sh && chmod +x quickstart.sh && ./quickstart.sh
+```
 
 ### Solution 2 - Virtual Machine Windows
 
