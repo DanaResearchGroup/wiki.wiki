@@ -1,3 +1,7 @@
+# !!!! Please Note THIS IS NEEDS TESTING !!!!
+
+If you attempt to install RMG 3.9 please speak to Calvin so it can be checked together
+
 # RMG Installation: Zeus
 
 ## Logging into Zeus
