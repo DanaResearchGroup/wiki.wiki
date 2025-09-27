@@ -18,7 +18,7 @@
 - Servers
   - [[Atlas|Atlas]]
   - [[Zeus|Zeus]]
-    - [[RMG Installation|Zeus:-RMG-Installation]]
+    - [[RMG (3.7) Installation|Zeus:-RMG-(3.7)-Installation]]
   - [[Azure|Azure]]
 - [[Remote Access to Group Computers]]
 - Software
