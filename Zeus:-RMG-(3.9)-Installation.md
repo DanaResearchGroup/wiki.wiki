@@ -119,6 +119,13 @@ Once the environment, `rmg_env` has been installed (this can take some time, so 
 conda activate rmg_env
 ```
 
+Then we need to ensure we have two packages installed on Zeus. One for home environment and one for rmg_env (which will reduce time later)
+
+```bash
+wget -qO- https://install.julialang.org | sh -s -- --yes --default-channel 1.10
+mamba install -y conda-forge::pyjuliacall
+```
+
 > Note:
 If these commands return an error due to being unable to find the conda/mamba command, try to either close and reopen your terminal to refresh your environment variables or type the following command.
 >
