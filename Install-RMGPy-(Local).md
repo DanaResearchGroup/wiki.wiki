@@ -130,18 +130,17 @@ Julia is a programming language that is used by RMS which RMG interfaces. We wil
     ```bash
     conda activate rmg_env
     ```
+3. Navigate to the RMG-Py folder if you are not in that directory using `cd \path\to\RMG-Py\`
 
-3. Copy the following command and paste it into the terminal:
+4. Run this command in the terminal (please ensure you activate the `rmg_env`
 
     ```bash
-    julia -e 'using Pkg; Pkg.add(PackageSpec(name="PyCall", rev="master"));Pkg.build("PyCall");Pkg.add(PackageSpec(name="ReactionMechanismSimulator",rev="main")); using ReactionMechanismSimulator;'
+    mamba install -y conda-forge::pyjuliacall
     ```
-
-    This will install Julia and the necessary Julia packages. Know that it takes a while to install Julia and the Julia packages. It may take several minutes to complete. Also, you may see some warnings. You can ignore these warnings.
-4. Copy the following command and paste it into your terminal. This command creates the connection from Python to Julia.
+5. Copy the following command and paste it into the terminal:
 
     ```bash
-    python -c "import julia; julia.install(); import diffeqpy; diffeqpy.install()"
+    source install_rms.sh
     ```
 
 Well done! You have successfully installed RMG-Py on your computer. You can now use RMG-Py.
