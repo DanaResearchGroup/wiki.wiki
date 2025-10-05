@@ -18,8 +18,8 @@ Go to Files -> Other Locations -> fill in the search bar the following: "sftp://
 
 For installation of software such as RMG-Py and ARC, refer to:
 
-[RMG-Py (3.9)](https://github.com/DanaResearchGroup/wiki/wiki/Zeus%3A-RMG-%283.7%29-Installation)
-
+- [RMG-Py (3.7)](https://github.com/DanaResearchGroup/wiki/wiki/Zeus%3A-RMG-%283.7%29-Installation)
+- [RMG-Py (3.9)](https://github.com/DanaResearchGroup/wiki/wiki/Zeus%3A-RMG-%283.9%29-Installation)
 
 # Gaussian
 * In order to execute Gaussian, the following command should be added to the submit script:
