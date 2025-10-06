@@ -27,7 +27,7 @@ Undergraduate students can use the available computers at the office or work on 
 
 - Python:
   Python is the main programming language we will be using.
-  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information. Do not install `Anaconda` as specified on the page - the software is now bloated. Continue on to installing `Miniforge` (Mamba/Conda) - It is described in the `How-to's` section on the right hand side.
+  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information. _**Do not install**_ `Anaconda` as specified on the page - the software is now bloated. Continue on to installing `Miniforge` (Mamba/Conda) - It is described in the `How-to's` section on the right hand side.
 
 - Bash:
   “Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again Shell”. You should be familiar with some very basic Bash commands.
