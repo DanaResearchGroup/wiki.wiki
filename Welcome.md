@@ -43,24 +43,6 @@ Our office and lab computers come pre-installed with the environments and softwa
 
 (Tip: Create a new folder under Home named "Code" and clone all your git repositories there.)
 
-Before installing these software repositories, it’s recommended to type <code>sudo apt install gcc g++ make</code> to make sure you have all the necessary compilers installed.
+Please refer to the `How-to's` section for all your installation needs:
 
-<ul>
-<li>RMG: Follow the instructions <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">in this link</a> to install RMG, start from step number 3.
-
-Note: When you get to step number 6, make sure to add these commands to your <code>.bashrc</code> file. Read [here](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#bashrc) to find out more about what this file is and how to edit it.
-
-When arriving to step 7 of running RMG for the first time, copy an example RMG input file from the folder <code>/Code/RMG-Py/examples/rmg/super_minimal/</code>. Paste this file in a new folder, e.g., <code>/Code/runs/RMG/example1/</code>. [Open the terminal in this new folder](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#to-open-a-terminal-do-one-of-the-following), and type the following command to run RMG:
-
-<code>python-jl ~/Code/RMG-Py/rmg.py input.py</code>
-
-You’re all set. You can explore the output created in this folder by RMG. Congrats!</li>
-
-<li><a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">ARC</a> </li>
-
-<p> Once you get to <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html#generating-rsa-ssh-keys-and-defining-servers">Generating RSA SSH keys and defining servers</a>. Check out <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/servers#set-a-password-less-access-using-an-rsa-ssh-key">
-Set a password-less access (using an RSA SSH key)</a> for further clarifications.</p> 
-
-<li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a> </li>
-
-</ul>
+<img width="406" height="681" alt="image" src="https://github.com/user-attachments/assets/e3a668da-e3b1-4d73-a2dc-aed067d14661" />
