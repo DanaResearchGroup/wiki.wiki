@@ -49,7 +49,7 @@ Then re-source your `.bashrc`
 Now it is recommended to utilise the command line version of `rclone` when setting up - `rclone config` but for the sake of ease and visual clarity we will do the web gui version.
 
 ```bash
-rclone rcd --rc-web-gui
+nohup rclone rcd --rc-web-gui --rc-no-auth --log-file=~/rclone-webgui.log > /dev/null 2>&1 &
 ```
 
 This shall open up the web version as seen:
