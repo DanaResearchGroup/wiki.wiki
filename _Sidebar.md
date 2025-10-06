@@ -51,7 +51,7 @@
 ***
 ### How-to's
 - [[Installations|installations]]
-- Linux
+- Ubuntu Linux
   - [[Installing Linux|Installing-Linux]]
   - [[Updating Linux|Updating-Linux]]
   - [[GitHub Registration|GitHub-Registration]]
@@ -63,6 +63,7 @@
   - [[Cantera Update|Cantera Update]]
   - [[Reaction Mechanism Simulator|Reaction-Mechanism-Simulator]]
   - [[Installing Gaussian16 Locally|Installing Gaussian16 Locally]]
+  - [[Setting up Cloud Storage connections (Dropbox etc.)|Setting-Up-RClone-(Dropbox,-Onedrive-etc.)]]
 - Working From Home
   - [[SSH & Office Access|Allow SSH Office Access and Logging into the Office Terminal]]
   - [[Windows Alias|Windows Powershell Alias]]
