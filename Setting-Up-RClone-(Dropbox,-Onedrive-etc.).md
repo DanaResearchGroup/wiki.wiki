@@ -109,7 +109,7 @@ Click `Create new mount`.
 
 You should then see a pop up of a lot of green ticks and settings that are overwhelming. That is fine. For this, you will just need to provide the name of the remote.
 
-![Imgur](https://imgur.com/jHgEF38)
+![Imgur](https://imgur.com/jHgEF38.png)
 
 Click `Open` and then it will provide you to enter a mount point. I provided
 `/home/calvin/mnt/onedrivepersonal/` but you may put it wherever you like. **!! PLEASE ENSURE THAT THE FOLDER YOU PUT IT IN EXISTS!!** 
