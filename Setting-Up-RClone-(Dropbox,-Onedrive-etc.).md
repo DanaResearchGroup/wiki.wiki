@@ -117,3 +117,43 @@ Click `Open` and then it will provide you to enter a mount point. I provided
 You should then see `Success!` show up at the top right of the gui. 
 
 You can then go to your `File Explorer` and navigate to the mount point (mine was `/home/calvin/mnt/onedrivepersonal/`) and viola! Everything should be there!
+
+# Persisting Mounts
+
+So unfortunately, when mounting via the webgui it isnt a long term solution because it does not persist once you close the webgui (terribly annoying).
+
+What you can do is either create an alias in the `.bashrc` or make a system servive - First option requires you to run the alias every time you reboot/restart the PC and the second is a bit more complicated but it will mount the drives everytime you start your PC.
+
+## Bashrc Alias
+
+So here is an example of my commands in my `.bashrc`
+
+```bash
+alias zmount='rclone mount zeus: ~/mnt/zeus \
+  --vfs-cache-mode full \
+  --vfs-cache-max-size 5G \
+  --vfs-cache-max-age 1h \
+  --dir-cache-time 2m \
+  --attr-timeout 1s \
+  --poll-interval 30s \
+  --daemon'
+
+alias zumount="pkill -f 'rclone mount zeus:'; fusermount3 -uz ~/mnt/zeus"
+```
+
+What you can do for yours is change the name of the alias (`zmount` and `zumount`) to whatever fits yours. Then where you see `mount zeus` for both, change it to the config name you create (like how mine was `OneDrive_Personal`). Then, you change `~/mnt/zeus` to wherever you want it mounted - for example as before `/home/calvin/mnt/onedrivepersonal/`. Eventually, it should look like this (if we were to do my changes)
+
+```bash
+alias omount='rclone mount OneDrive_Personal: /home/calvin/mnt/onedrivepersonal/ \
+  --vfs-cache-mode full \
+  --vfs-cache-max-size 5G \
+  --vfs-cache-max-age 1h \
+  --dir-cache-time 2m \
+  --attr-timeout 1s \
+  --poll-interval 30s \
+  --daemon'
+
+alias oumount="pkill -f 'rclone mount OneDrive_Personal:'; fusermount3 -uz /home/calvin/mnt/onedrivepersonal/"
+```
+
+Note, the `oumount`/`zumount` is a way to unmount essentially the drive if you ever decide to do that.
