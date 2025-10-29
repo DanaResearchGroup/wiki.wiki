@@ -1,4 +1,8 @@
-## Installing Python
+# Please go to this link
+
+https://github.com/DanaResearchGroup/wiki/wiki/Installing-Mamba-%28Conda%29
+
+## (DEPRECATED) Installing Python
 
 We use Python within a data science platform called **Anaconda**. Anaconda comes with a dependency manager called Conda, which assists in managing all external libraries and their versions that we will use within Python.
 
