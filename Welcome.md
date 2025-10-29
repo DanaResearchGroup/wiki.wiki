@@ -41,6 +41,8 @@ Undergraduate students can use the available computers at the office or work on 
   We have a group account, where we update meetings' presentations and recordings, and additional useful tools. You can also use the folder "Personal
 Folders" to back up your stuff. The group user name and password are available on slack.
 
+- Install TeamViewer and Zoom.
+
 
 
 Our office and lab computers come pre-installed with the environments and software tools we develop. Once on Linux, and now that you have Anaconda with Python and you know git, you can also install the software repositories on your own computer, if you'd like:
