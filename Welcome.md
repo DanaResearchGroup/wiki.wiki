@@ -16,6 +16,8 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 
 - Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
 
+- Follow our `How-to` section [Installation](https://github.com/DanaResearchGroup/wiki/wiki/Installing-Linux).
+
 - Download <a href="https://slack.com/intl/en-il/">Slack</a>:
   Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
 
