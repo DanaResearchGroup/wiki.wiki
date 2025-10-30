@@ -151,16 +151,17 @@ You will need to add RMG-Py to the PYTHONPATH to ensure that you can access RMG 
 nano ~/.bashrc
 ```
 
-Copy and paste these two lines into the `.bashrc` file. 
+Copy and paste these three lines into the `.bashrc` file. 
 
 :exclamation::exclamation:**PLEASE EDIT THE PATH TO REFLECT THE CORRECT PATH TO RMG-Py**:exclamation::exclamation:
 
 ```bashrc
-export PYTHONPATH=YourFolder/RMG-Py/:$PYTHONPATH
-export PATH=YourFolder/RMG-Py/:$PATH
+export PYTHONPATH=~/Code/RMG-Py/:$PYTHONPATH
+export PATH=~/Code/RMG-Py/:$PATH
+alias rmgdir=~/Code/RMG-Py
 ```
 
-> **NOTE**: Make sure to change `YourFolder` to the path leading to the RMG-Py code. Not doing so will lead to an error stating that python cannot find the module rmgpy.
+> **NOTE**: I have provided the assumed path of RMG-Py above assuming you followed the steps. The `alias` is a way of being able to always change directory to the RMG-Py folder when you type into the terminal `rmgdir`
 
 ## Installing ZLIB
 
@@ -189,7 +190,7 @@ export LD_PRELOAD=/home/<USERNAME>/bin/lib/libz.so.1.2.9:$LD_PRELOAD
 
 This is the most precarious part of the RMG installation.
 
-In your command-line shell, do the following:
+In your command-line shell, do the following (You MUST be in the `RMG-Py` folder)
 
 ```bash
 cp -a install_rms.sh install_rms.sh.bak
