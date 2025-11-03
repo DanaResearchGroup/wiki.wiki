@@ -10,7 +10,7 @@ These instructions have been adapted from [GitHub's documentation](https://docs.
 2. In the terminal, paste the following command and press `Enter`:
 
     ```bash
-    ssh-keygen -t ed25519 -C "
+    ssh-keygen -t ed25519
     ```
 
 3. This will prompt you to enter a file in which to save the key. Press `Enter` to accept the default location.
