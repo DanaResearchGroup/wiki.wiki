@@ -20,6 +20,33 @@ we will begin by entering "files" and searching for the relevant zeus folder:
 
 now enter "runs" and then the file labled "RMG"
 
+the folders presented next are regarding the different molecules being researched. Choose 
+the molecule you’re interested to run on. 
+
+<img width="781" height="262" alt="image" src="https://github.com/user-attachments/assets/e7ceda88-4942-4c92-b08c-9d2c36024558" />
+
+Next, a display of all the different runs will appear. 
+
+<img width="963" height="470" alt="image" src="https://github.com/user-attachments/assets/690a07c7-3d66-41f9-acb0-38a0564f911a" />
+
+for the sake of the new run we will open a blank folder and name it indicitivley. The new folder must contain an input file and a submit file. those are the only two required, and it's best to leave the folder with only them. "Input" contains all the information required for RMG to understand how to operate. "submit" is crucial in order to close the command. The submit file must 
+introduce the file by name, so it's best to take the usual submit format and only change the file name within it.
+
+<img width="1077" height="457" alt="image" src="https://github.com/user-attachments/assets/604814af-6906-49b9-bec3-b15b289f29f7" />
+
+submit file display: 
+<img width="1112" height="518" alt="image" src="https://github.com/user-attachments/assets/6ff31e5b-b417-4333-b7c9-c992bb4d871e" />
+
+it’s crucial to make sure the file mentioned in the submit command is the relevant one.  
+(at the #PBS and at line 10 where it says “PBS_O_WORKDIR”).
+
+
+the input file:
+
+the input file is more complex than the submit file. It contains all the reaction participants, temperature and pressure boandaries, core and edge definitions, and plenty more. some of the the bits specified in the input file are mandatory, while others are completley optional. begginers are advised to read through RMGs website which contains a whole manual describing how to put an input file together.
+
+https://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/input.html
+
 
 
 
