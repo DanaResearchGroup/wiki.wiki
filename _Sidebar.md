@@ -50,6 +50,7 @@
 - [[DMPNN Model|DMPNN Model]]
 ***
 ### How-to's
+- [[begginers guide to RMG]]
 - [[Installations|installations]]
 - Ubuntu Linux
   - [[Installing Linux|Installing-Linux]]
