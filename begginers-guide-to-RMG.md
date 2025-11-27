@@ -159,7 +159,10 @@ species:
     smiles: "CC(CO[O])CC(C)(C)C"
     
 #reactions:
+
 #  - label: "o2 + [CH2]C(C)CC(C)(C)C <=> CC(CO[O])CC(C)(C)C"
+
+
 
 the submit file should look like this:
 
@@ -189,5 +192,6 @@ the library itself will present as a new py file.
 it's recommended to copy it to 
 
 /home/peleg_liza/Code/RMG-database/input/thermo/libraries
+
 /home/peleg_liza/Code/RMG-database/input/kinetics/libraries
 
