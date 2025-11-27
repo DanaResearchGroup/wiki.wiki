@@ -133,27 +133,41 @@ similarly to the methods used for running an RMG calculation, ARC requires an in
 
 
 here's an example for an input file's contents:
+
 project: iso1000
+
 level_of_theory: CCSD(T)-F12/aug-cc-pvtz//wb97xd/def2tzvp
+
 compute_thermo: true
+
 allow_nonisomorphic_2d: True
 
 job_types:
+
   rotors: false
+
   conf_opt: true
+
   fine: true
+
   freq: true
+
   opt: true
+
   sp: true
 
 species:
+
   - label: "o2"
+
     smiles: "[O][O]"
 
   - label: "[CH2]C(C)CC(C)(C)C"
+
     smiles: "[CH2]C(C)CC(C)(C)C"
 
   - label: "CC(CO[O])CC(C)(C)C"
+
     smiles: "CC(CO[O])CC(C)(C)C"
 
 reactions:
@@ -164,10 +178,15 @@ reactions:
 the submit file should look like this:
 
 #!/bin/bash
+
 #PBS -N iso2810
+
 #PBS -q alon_q
+
 #PBS -l select=1:ncpus=10:host=n170
+
 #PBS -o out.txt
+
 #PBS -e err.txt
 
 source /home/peleg.avnaim/.bashrc
