@@ -133,12 +133,10 @@ similarly to the methods used for running an RMG calculation, ARC requires an in
 
 
 here's an example for an input file's contents:
-
 project: iso1000
 level_of_theory: CCSD(T)-F12/aug-cc-pvtz//wb97xd/def2tzvp
 compute_thermo: true
 allow_nonisomorphic_2d: True
-
 
 job_types:
   rotors: false
@@ -154,13 +152,12 @@ species:
 
   - label: "[CH2]C(C)CC(C)(C)C"
     smiles: "[CH2]C(C)CC(C)(C)C"
-  
+
   - label: "CC(CO[O])CC(C)(C)C"
     smiles: "CC(CO[O])CC(C)(C)C"
-    
-#reactions:
 
-#  - label: "o2 + [CH2]C(C)CC(C)(C)C <=> CC(CO[O])CC(C)(C)C"
+reactions:
+  - label: "o2 + [CH2]C(C)CC(C)(C)C <=> CC(CO[O])CC(C)(C)C"
 
 
 
@@ -180,6 +177,9 @@ cd $PBS_O_WORKDIR
 conda activate arc_env
 
 python /home/peleg.avnaim/Code/ARC/ARC.py input.yml
+
+
+
 
 (be sure to change the file name to the one you're operating on.
 
