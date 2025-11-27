@@ -47,6 +47,81 @@ the input file is more complex than the submit file. It contains all the reactio
 
 https://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/input.html
 
+for a run to take place – right click on the file display and choose “open remote/local”, then enter your password and click enter to ensure the process begins.
+It’s usually best for the run to happen remotely since the run tends to be quite heavy.
+
+<img width="922" height="446" alt="image" src="https://github.com/user-attachments/assets/3a2e9bc2-d36b-42e7-acd8-2e46939854ee" />
+
+the command “sb” will run the file, and the comment “st” will check its status. 
+In case there is a requirement to terminate the run, the relevant command is – “qdel “ + “file 
+number”. 
+The refresh command is ctrl R. 
+As the file runs, RMG works through all the possible different reactions with regards to 
+likelihood. The results will be a display of the most probable outcomes. 
+
+A word regarding “smiles”: 
+
+Smiles is a method used to translate molecule builds to a form more comfortable for the 
+computer to understand. It's kind of like the computers substitute for IUPAC. every material’s Wikipedia page should contain it's smiles.
+
+<img width="781" height="417" alt="image" src="https://github.com/user-attachments/assets/9f7be37e-96a1-44f4-a19b-7a6b9a335ad2" />
+
+Given the smiles, the RMG webpage can use it to draw the molecule under “molecule 
+search” 
+<img width="757" height="502" alt="image" src="https://github.com/user-attachments/assets/887860b2-c448-4b8d-bbe2-0712cbe6e4df" />
+
+Cantera:
+
+Cantera is the program we use to visualize the results from RMG run and compare them to the 
+real results.
+in order to display your run results, search for the file named "cantera" which is meant to appear in the folder once the run is complete. 
+
+1 - cantera folder within run folder
+
+inside it you will find the appropriate YAML files which contain the display instructions for Cantera. no copy them and paste them into a new file within 
+
+home --> Cantera --> relevant material
+
+within this page the files are sectioned per run. open a new one with the corresponding name and paste the YAML  file.
+there is one more file we need in order to display our results, and that is the python file itself
+
+2
+
+it is easy to find in neighboring folders and can also be coppied and pasted in to your new file. just be sure to change the directory from within so that the correct YAML file is displayed.
+
+3
+
+now that we have a new folder with the two crucial files, we can display on Cantera. to see the results, simply  right click and choose open terminal → 
+The commands from here are : “ct” and then “j”. 
+A successful command will look like this: 
+
+<img width="1085" height="522" alt="image" src="https://github.com/user-attachments/assets/623af748-6f62-402b-9031-7336a5333d23" />
+
+Jupyter will open and display the file created with the appropriate name: 
+
+<img width="1090" height="563" alt="image" src="https://github.com/user-attachments/assets/96c81dcd-19c1-494e-8977-3cd6b3204329" />
+
+double click on the ipynb file and a display like this will appear:
+
+<img width="1026" height="626" alt="image" src="https://github.com/user-attachments/assets/0c582c9d-486e-40c7-b2ca-365146cba61c" />
+
+This graph represents the similarity between the results of the run and the real results. This is 
+the representation of the success of our run. This graph determines whether or not a 
+sensitivity check is required, and a new library should be created for the sake of tuning our 
+accuracy.
+
+Sensitivity check:
+
+in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another folder best saved on another area in the computer
+
+First enter home → SA_solver_jobs → isooctane/nheptane → open new folder with matching name to the run and add solver results.
+Inside the file there should be a graphing that looks like this: 
+
+<img width="792" height="567" alt="image" src="https://github.com/user-attachments/assets/a5df9ef0-5e5d-4b43-a186-fdf54f1667ce" />
+
+This is the display of the participating components sorted by the size of their impact in the 
+reaction. The larger the bar, the bigger the impact.  
+
 
 
 
