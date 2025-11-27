@@ -1,4 +1,4 @@
-<img width="808" height="503" alt="image" src="https://github.com/user-attachments/assets/2eb9a000-b4ad-4b03-b1f1-1e5282f06bf1" />
+<img width="807" height="476" alt="image" src="https://github.com/user-attachments/assets/7e852c00-67e1-4ffa-bc44-3b0e2d3e8aa2" />
 
 welcome to the step by step manual designed to guide those of us working on SAF projects!
 feel free to edit this page for the sake of clarity.
