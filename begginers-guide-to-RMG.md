@@ -124,4 +124,70 @@ reaction. The larger the bar, the bigger the impact.
 
 
 
+creating a new library using ARC:
+
+After analyzing the "problematic" reactions and materials in the RMG run, we can create brand new kinetic libraries that will help calculate the next run more accurately.
+
+in the RUNS folder we will enter ARC, and then find the material we are researching and create a new file for our run.
+similarly to the methods used for running an RMG calculation, ARC requires an input and submit file, only this time the input file is less complex.
+
+
+here's an example for an input file's contents:
+
+project: iso1000
+level_of_theory: CCSD(T)-F12/aug-cc-pvtz//wb97xd/def2tzvp
+compute_thermo: true
+allow_nonisomorphic_2d: True
+
+
+job_types:
+  rotors: false
+  conf_opt: true
+  fine: true
+  freq: true
+  opt: true
+  sp: true
+
+species:
+  - label: "o2"
+    smiles: "[O][O]"
+
+  - label: "[CH2]C(C)CC(C)(C)C"
+    smiles: "[CH2]C(C)CC(C)(C)C"
+  
+  - label: "CC(CO[O])CC(C)(C)C"
+    smiles: "CC(CO[O])CC(C)(C)C"
+    
+#reactions:
+#  - label: "o2 + [CH2]C(C)CC(C)(C)C <=> CC(CO[O])CC(C)(C)C"
+
+the submit file should look like this:
+
+#!/bin/bash
+#PBS -N iso2810
+#PBS -q alon_q
+#PBS -l select=1:ncpus=10:host=n170
+#PBS -o out.txt
+#PBS -e err.txt
+
+source /home/peleg.avnaim/.bashrc
+
+cd $PBS_O_WORKDIR
+
+conda activate arc_env
+
+python /home/peleg.avnaim/Code/ARC/ARC.py input.yml
+
+(be sure to change the file name to the one you're operating on.
+
+
+the command for running these files is "sb" and a status check is "st".
+*this step also requires a password
+
+a successful run will provide us with a brand new library which can be located in a new file named "output" which should contain another file named "RMG libraries"
+the library itself will present as a new py file.
+it's recommended to copy it to 
+
+/home/peleg_liza/Code/RMG-database/input/thermo/libraries
+/home/peleg_liza/Code/RMG-database/input/kinetics/libraries
 
