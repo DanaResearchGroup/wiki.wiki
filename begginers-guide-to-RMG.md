@@ -158,14 +158,16 @@ one click will give us:
 
 5) creating a new library using ARC:
 
-After analyzing the "problematic" reactions and materials in the RMG run, we can create brand new kinetic libraries that will help calculate the next run more accurately.
-
+After analyzing the "problematic" reactions and materials in the RMG run, we can create brand new libraries that will help calculate the next run more accurately.
 in the RUNS folder we will enter ARC, and then find the material we are researching and create a new file for our run.
 similarly to the methods used for running an RMG calculation, ARC requires an input and submit file, only this time the input file is less complex.
 
-
 here's an example for an input file's contents:
 
+<img width="845" height="635" alt="image" src="https://github.com/user-attachments/assets/741cacf7-5936-49d6-94bd-27fed9cddc67" />
+
+and in text:
+-----------------------------------------------------------------------------
 project: iso1000
 
 level_of_theory: CCSD(T)-F12/aug-cc-pvtz//wb97xd/def2tzvp
@@ -204,11 +206,15 @@ species:
 
 reactions:
   - label: "o2 + [CH2]C(C)CC(C)(C)C <=> CC(CO[O])CC(C)(C)C"
-
+-----------------------------------------------------------------------------
 
 
 the submit file should look like this:
 
+<img width="671" height="391" alt="image" src="https://github.com/user-attachments/assets/2e3bfd1a-1ec9-4c5e-8aa1-664708fbe1d9" />
+
+and in text:
+-----------------------------------------------------------------------------
 #!/bin/bash
 
 #PBS -N iso2810
@@ -228,8 +234,7 @@ cd $PBS_O_WORKDIR
 conda activate arc_env
 
 python /home/peleg.avnaim/Code/ARC/ARC.py input.yml
-
-
+-----------------------------------------------------------------------------
 
 
 (be sure to change the file name to the one you're operating on.
