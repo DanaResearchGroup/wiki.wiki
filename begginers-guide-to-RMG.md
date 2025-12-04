@@ -158,7 +158,13 @@ accuracy.
 
 in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another example of a folder best saved on another area in the computer for the sake of orginization.
 
-Enter home → SA_solver_jobs → isooctane/nheptane → open new folder with matching name to the run and paste in the solver results.
+<img width="1001" height="573" alt="image" src="https://github.com/user-attachments/assets/0edcb739-4312-4268-8d3c-0c186f06886c" />
+
+Enter home and then enter "SA_solver_jobs"
+
+<img width="942" height="423" alt="image" src="https://github.com/user-attachments/assets/ab1be85b-da40-4a33-b34b-f893ae0dbba6" />
+
+choose isooctane/nheptane and then open new folder with matching name to the run and paste in the solver results.
 Inside the file there should be a graphing that looks like this: 
 
 <img width="792" height="567" alt="image" src="https://github.com/user-attachments/assets/a5df9ef0-5e5d-4b43-a186-fdf54f1667ce" />
