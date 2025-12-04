@@ -271,4 +271,7 @@ it's recommended to copy it to
 
 **best of luck!**
 
+
+<img width="898" height="462" alt="image" src="https://github.com/user-attachments/assets/44449e4f-10f6-4d7f-831f-1c874be205fa" />
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
