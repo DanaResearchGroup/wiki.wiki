@@ -70,7 +70,7 @@ Given the smiles, the RMG webpage can use it to draw the molecule under “molec
 search” 
 <img width="757" height="502" alt="image" src="https://github.com/user-attachments/assets/887860b2-c448-4b8d-bbe2-0712cbe6e4df" />
 
-Cantera:
+3) Cantera:
 
 Cantera is the program we use to visualize the results from RMG run and compare them to the 
 real results.
@@ -78,16 +78,16 @@ in order to display your run results, search for the file named "cantera" which 
 
 1 - cantera folder within run folder
 
-inside it you will find the appropriate YAML files which contain the display instructions for Cantera. no copy them and paste them into a new file within 
+inside it you will find the appropriate YML files which contain the display instructions for Cantera. no copy them and paste them into a new file within 
 
 home --> Cantera --> relevant material
 
-within this page the files are sectioned per run. open a new one with the corresponding name and paste the YAML  file.
+within this page the files are sectioned per run. open a new one with the corresponding name and paste the YML  file.
 there is one more file we need in order to display our results, and that is the python file itself
 
 2
 
-it is easy to find in neighboring folders and can also be coppied and pasted in to your new file. just be sure to change the directory from within so that the correct YAML file is displayed.
+it is easy to find in neighboring folders and can also be coppied and pasted in to your new file. just be sure to change the directory from within so that the correct YML file is displayed.
 
 3
 
@@ -110,7 +110,7 @@ the representation of the success of our run. This graph determines whether or n
 sensitivity check is required, and a new library should be created for the sake of tuning our 
 accuracy.
 
-Sensitivity check:
+4) Sensitivity check:
 
 in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another folder best saved on another area in the computer
 
