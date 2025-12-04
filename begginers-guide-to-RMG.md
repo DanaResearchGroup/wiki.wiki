@@ -3,7 +3,7 @@
 welcome to the step by step manual designed to guide those of us working on SAF projects!
 feel free to edit this page for the sake of clarity.
 
-1) understanding the work process:
+**1) understanding the work process:**
 
 <img width="673" height="492" alt="image" src="https://github.com/user-attachments/assets/ec98f699-825a-49f0-b7d6-c8bd7d55c5d6" />
 
@@ -14,7 +14,7 @@ the aim in contributing to RMG is to help it become a more reliable tool for kin
 <img width="813" height="221" alt="image" src="https://github.com/user-attachments/assets/aab44715-dbac-46af-ba53-1c6b3f4acbc5" />
 
 
-2) runs on RMG - how to:
+**2) runs on RMG - how to:**
 
 we will begin by entering "files" and searching for the relevant zeus folder:
 
@@ -103,7 +103,7 @@ Given the smiles, the RMG webpage can use it to draw the molecule under “molec
 search” 
 <img width="757" height="502" alt="image" src="https://github.com/user-attachments/assets/887860b2-c448-4b8d-bbe2-0712cbe6e4df" />
 
-3) Cantera:
+**3) Cantera:**
 
 Cantera is the program we use to visualize the results from RMG run and compare them to the 
 real results.
@@ -143,7 +143,7 @@ the representation of the success of our run. This graph determines whether or n
 sensitivity check is required, and a new library should be created for the sake of tuning our 
 accuracy.
 
-4) Sensitivity check:
+**4) Sensitivity check:**
 
 in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another example of a folder best saved on another area in the computer for the sake of orginization.
 
@@ -189,7 +189,7 @@ one click will give us:
 <img width="742" height="732" alt="image" src="https://github.com/user-attachments/assets/1473c749-2c51-41d2-8bf8-57db289e43a3" />
 
 
-5) creating a new library using ARC:
+**5) creating a new library using ARC:**
 
 After analyzing the "problematic" reactions and materials in the RMG run, we can create brand new libraries that will help calculate the next run more accurately.
 in the RUNS folder we will enter ARC, and then find the material we are researching and create a new file for our run.
