@@ -3,6 +3,8 @@
 welcome to the step by step manual designed to guide those of us working on SAF projects!
 feel free to edit this page for the sake of clarity.
 
+
+
 **1) understanding the work process:**
 
 <img width="673" height="492" alt="image" src="https://github.com/user-attachments/assets/ec98f699-825a-49f0-b7d6-c8bd7d55c5d6" />
