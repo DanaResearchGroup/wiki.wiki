@@ -245,8 +245,23 @@ python /home/peleg.avnaim/Code/ARC/ARC.py input.yml
 the command for running these files is "sb" and a status check is "st".
 *this step also requires a password
 
-a successful run will provide us with a brand new library which can be located in a new file named "output" which should contain another file named "RMG libraries"
-the library itself will present as a new py file.
+a successful run will provide us with a brand new library which can be located in a new file named "output":
+
+<img width="702" height="373" alt="image" src="https://github.com/user-attachments/assets/62f66c9f-db66-4e3f-997f-98d8b0974599" />
+
+which should contain another file named "RMG libraries":
+
+<img width="742" height="200" alt="image" src="https://github.com/user-attachments/assets/9d0359b0-6bdc-4442-85cd-e61990482c0c" />
+
+the library itself will present as a new python file.
+
+<img width="741" height="187" alt="image" src="https://github.com/user-attachments/assets/9e921eaa-b225-4bcc-b080-f4ae0c809771" />
+
+
+example of library content:
+
+<img width="655" height="540" alt="image" src="https://github.com/user-attachments/assets/e5b81c0e-379c-4e60-a7d9-a4e69d36070a" />
+
 it's recommended to copy it to 
 
 /home/peleg_liza/Code/RMG-database/input/thermo/libraries
