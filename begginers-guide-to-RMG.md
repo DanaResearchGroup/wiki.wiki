@@ -125,11 +125,17 @@ reaction. The larger the bar, the bigger the impact.
 here is a useful video which explains the meaning of the graphs in depth - https://www.youtube.com/watch?v=EuCk2HmIe1o
 
 withing the same RMG file where the run was complete, you will find a file named "output.html"
+
 <img width="1208" height="611" alt="image" src="https://github.com/user-attachments/assets/0e6ef937-a4a9-4646-8dfe-949abd058ab6" />
+
 double click this file to find an entire display of the materials which participated in the run:
+
 <img width="1208" height="762" alt="image" src="https://github.com/user-attachments/assets/32d7bb64-47ac-4a1c-a146-e056cde19467" />
+
 and if you scrole down - you will find all the reactions of the run, displayed numericaly:
-<img width="917" height="818" alt="image" src="https://github.com/user-attachments/assets/86a57948-c473-4730-b086-2b2c5ed5a3ef" />
+
+<img width="852" height="532" alt="image" src="https://github.com/user-attachments/assets/1fab1d2c-14b6-4c3a-af2c-6c23512713db" />
+
 the right most coloumn contains the library used to calculate that specific reaction. now the real work begins -
 we must find the most impactful reactions, and search for them in the HTML file. then we must check the library used to calculate them. when we find reactions calculated be "weak" libraries, or by an RMG estimation (H_abstraction or R_recombination) those are the reactions we shall target when creating new and more accurate libraries.
 
