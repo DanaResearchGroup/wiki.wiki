@@ -16,7 +16,8 @@ the aim in contributing to RMG is to help it become a more reliable tool for kin
 2) runs on RMG - how to:
 
 we will begin by entering "files" and searching for the relevant zeus folder:
-<img width="1008" height="475" alt="image" src="https://github.com/user-attachments/assets/db10f239-0307-4832-960c-d5c4e0a776ef" />
+
+<img width="1068" height="405" alt="image" src="https://github.com/user-attachments/assets/6b188ff9-bc16-493b-a425-d04d2dd3251f" />
 
 now enter "runs" and then the file labled "RMG"
 
