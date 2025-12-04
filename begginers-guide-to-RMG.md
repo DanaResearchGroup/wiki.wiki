@@ -8,6 +8,7 @@ feel free to edit this page for the sake of clarity.
 <img width="673" height="492" alt="image" src="https://github.com/user-attachments/assets/ec98f699-825a-49f0-b7d6-c8bd7d55c5d6" />
 
 the aim in contributing to RMG is to help it become a more reliable tool for kinetic and thermodynamic modeling. in the image above you can see exactly how this is done. an initial run on RMG will grant us results. through the site - Cantera we can see how accurate said results are. for the sake of perfecting the model, we must suply RMG with more reliable libraries. these libraries will be created through ARC. keep in mind - we could potentialy create many libraries per RMG run, but there is a clever approach to this step. if we simply do a sensitivity analysis, we can discover what reactions and components are affecting the results the most, and then prioritize them when creating new libraries.
+
 <img width="462" height="262" alt="image" src="https://github.com/user-attachments/assets/dc9759ec-63e7-4d90-b323-b3713811f688" />
 
 <img width="813" height="221" alt="image" src="https://github.com/user-attachments/assets/aab44715-dbac-46af-ba53-1c6b3f4acbc5" />
@@ -19,9 +20,13 @@ we will begin by entering "files" and searching for the relevant zeus folder:
 
 <img width="563" height="551" alt="image" src="https://github.com/user-attachments/assets/589c915c-73ee-4a46-94c3-23a2921ba7d2" />
 
-now enter "runs" and then the file labled "RMG"
+now enter "runs" 
 
-<img width="1068" height="405" alt="image" src="https://github.com/user-attachments/assets/6b188ff9-bc16-493b-a425-d04d2dd3251f" />
+<img width="1367" height="246" alt="image" src="https://github.com/user-attachments/assets/030abcb4-4bcc-4c9a-9ff2-ae405f6f2ace" />
+
+and then the file labled "RMG"
+
+<img width="978" height="427" alt="image" src="https://github.com/user-attachments/assets/bd57c78e-39e5-4afa-b50b-bc64f5542e56" />
 
 the folders presented next are regarding the different molecules being researched. Choose 
 the molecule you’re interested to run on. 
