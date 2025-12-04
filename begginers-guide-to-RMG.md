@@ -113,20 +113,24 @@ Cantera is the program we use to visualize the results from RMG run and compare 
 real results.
 in order to display your run results, search for the file named "cantera" which is meant to appear in the folder once the run is complete. 
 
-1 - cantera folder within run folder
+<img width="872" height="430" alt="image" src="https://github.com/user-attachments/assets/b07dcb02-71fa-4c55-afaf-223f9653ea5a" />
 
-inside it you will find the appropriate YML files which contain the display instructions for Cantera. no copy them and paste them into a new file within 
+inside it you will find the appropriate YML files which contain the display instructions for Cantera.
 
-home --> Cantera --> relevant material
+<img width="812" height="305" alt="image" src="https://github.com/user-attachments/assets/5686b0fc-651a-4b56-ab16-3a8a38e57100" />
 
-within this page the files are sectioned per run. open a new one with the corresponding name and paste the YML  file.
+copy the files, and head to home and find the file named cantera. inside it you will find relevant material folders:
+ 
+<img width="1046" height="561" alt="image" src="https://github.com/user-attachments/assets/6fdb112a-fd1d-4763-ba20-ae28b161b30d" />
+
+within each material folder, the files are sectioned per run. open a new one with the corresponding name and paste your new YML files.
 there is one more file we need in order to display our results, and that is the python file itself
 
-2
+<img width="1107" height="367" alt="image" src="https://github.com/user-attachments/assets/81d25573-0109-40ad-89f0-589f377630a5" />
 
 it is easy to find in neighboring folders and can also be coppied and pasted in to your new file. just be sure to change the directory from within so that the correct YML file is displayed.
 
-3
+<img width="1116" height="618" alt="image" src="https://github.com/user-attachments/assets/7cf5f904-30f3-44f8-aeb3-2cc37f811615" />
 
 now that we have a new folder with the two crucial files, we can display on Cantera. to see the results, simply  right click and choose open terminal → 
 The commands from here are : “ct” and then “j”. 
