@@ -75,7 +75,7 @@ https://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/input.html
 for a run to take place – right click on the file display and choose “open remote/local”, then enter your password and click enter to ensure the process begins.
 It’s usually best for the run to happen remotely since the run tends to be quite heavy.
 
-<img width="922" height="446" alt="image" src="https://github.com/user-attachments/assets/3a2e9bc2-d36b-42e7-acd8-2e46939854ee" />
+<img width="970" height="357" alt="image" src="https://github.com/user-attachments/assets/232bf7b2-a4f9-4955-a4d0-a1445a792733" />
 
 the command “sb” will run the file, and the comment “st” will check its status. 
 In case there is a requirement to terminate the run, the relevant command is – “qdel “ + “file 
