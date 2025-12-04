@@ -268,6 +268,7 @@ it's recommended to copy it to
 
 
 **be sure to add the new library to the next run, and watch the display of the graph on Cantera improve :)**
+
 **best of luck!**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
