@@ -23,7 +23,7 @@ now enter "runs" and then the file labled "RMG"
 the folders presented next are regarding the different molecules being researched. Choose 
 the molecule you’re interested to run on. 
 
-<img width="781" height="262" alt="image" src="https://github.com/user-attachments/assets/e7ceda88-4942-4c92-b08c-9d2c36024558" />
+<img width="635" height="270" alt="image" src="https://github.com/user-attachments/assets/df84b655-a251-4920-8a62-8127010630a0" />
 
 Next, a display of all the different runs will appear. 
 
