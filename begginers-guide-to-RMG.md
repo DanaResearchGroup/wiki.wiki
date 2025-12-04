@@ -37,6 +37,31 @@ introduce the file by name, so it's best to take the usual submit format and onl
 submit file display: 
 <img width="1112" height="518" alt="image" src="https://github.com/user-attachments/assets/6ff31e5b-b417-4333-b7c9-c992bb4d871e" />
 
+submit file contents:
+--------------------------------------------------------------------
+
+#!/bin/bash -l
+
+#PBS -N iso3005_RMG
+#PBS -q alon_q
+#PBS -l walltime=500:00:00
+#PBS -l select=1:ncpus=16
+#PBS -o out.txt
+#PBS -e err.txt
+
+PBS_O_WORKDIR=/home/peleg.avnaim/Runs/RMG/isooctane/iso3005
+cd $PBS_O_WORKDIR
+
+conda activate rmg_env
+
+touch initial_time
+
+python-jl /home/peleg.avnaim/Code/RMG-Py/rmg.py -n 16 input.py
+
+touch final_time
+
+-----------------------------------------------------------------------------------
+
 it’s crucial to make sure the file mentioned in the submit command is the relevant one.  
 (at the #PBS and at line 10 where it says “PBS_O_WORKDIR”).
 
