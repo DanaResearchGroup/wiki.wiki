@@ -14,6 +14,8 @@ the aim in contributing to RMG is to help it become a more reliable tool for kin
 <img width="813" height="221" alt="image" src="https://github.com/user-attachments/assets/aab44715-dbac-46af-ba53-1c6b3f4acbc5" />
 
 
+
+
 **2) runs on RMG - how to:**
 
 we will begin by entering "files" and searching for the relevant zeus folder:
@@ -143,6 +145,9 @@ the representation of the success of our run. This graph determines whether or n
 sensitivity check is required, and a new library should be created for the sake of tuning our 
 accuracy.
 
+
+
+
 **4) Sensitivity check:**
 
 in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another example of a folder best saved on another area in the computer for the sake of orginization.
@@ -187,6 +192,8 @@ for example - if we want to discover the smiles of :
 
 one click will give us:
 <img width="742" height="732" alt="image" src="https://github.com/user-attachments/assets/1473c749-2c51-41d2-8bf8-57db289e43a3" />
+
+
 
 
 **5) creating a new library using ARC:**
