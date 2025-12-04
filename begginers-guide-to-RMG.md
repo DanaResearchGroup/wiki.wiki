@@ -112,9 +112,9 @@ accuracy.
 
 4) Sensitivity check:
 
-in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another folder best saved on another area in the computer
+in order to understand what materials and reactions have the biggest impact we need to take a look at another folder created by the RMG run called "solver" this is another example of a folder best saved on another area in the computer for the sake of orginization.
 
-First enter home → SA_solver_jobs → isooctane/nheptane → open new folder with matching name to the run and add solver results.
+Enter home → SA_solver_jobs → isooctane/nheptane → open new folder with matching name to the run and paste in the solver results.
 Inside the file there should be a graphing that looks like this: 
 
 <img width="792" height="567" alt="image" src="https://github.com/user-attachments/assets/a5df9ef0-5e5d-4b43-a186-fdf54f1667ce" />
@@ -122,9 +122,18 @@ Inside the file there should be a graphing that looks like this:
 This is the display of the participating components sorted by the size of their impact in the 
 reaction. The larger the bar, the bigger the impact.  
 
+here is a useful video which explains the meaning of the graphs in depth - https://www.youtube.com/watch?v=EuCk2HmIe1o
 
+withing the same RMG file where the run was complete, you will find a file named "output.html"
+<img width="1208" height="611" alt="image" src="https://github.com/user-attachments/assets/0e6ef937-a4a9-4646-8dfe-949abd058ab6" />
+double click this file to find an entire display of the materials which participated in the run:
+<img width="1208" height="762" alt="image" src="https://github.com/user-attachments/assets/32d7bb64-47ac-4a1c-a146-e056cde19467" />
+and if you scrole down - you will find all the reactions of the run, displayed numericaly:
+<img width="917" height="818" alt="image" src="https://github.com/user-attachments/assets/86a57948-c473-4730-b086-2b2c5ed5a3ef" />
+the right most coloumn contains the library used to calculate that specific reaction. now the real work begins -
+we must find the most impactful reactions, and search for them in the HTML file. then we must check the library used to calculate them. when we find reactions calculated be "weak" libraries, or by an RMG estimation (H_abstraction or R_recombination) those are the reactions we shall target when creating new and more accurate libraries.
 
-creating a new library using ARC:
+5) creating a new library using ARC:
 
 After analyzing the "problematic" reactions and materials in the RMG run, we can create brand new kinetic libraries that will help calculate the next run more accurately.
 
