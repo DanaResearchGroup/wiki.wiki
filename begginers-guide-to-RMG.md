@@ -267,7 +267,7 @@ it's recommended to copy it to
 /home/peleg_liza/Code/RMG-database/input/thermo/libraries
 
 
-**be sure to add the new library to the next run, and watch the display of the graph on Cantera improve :)**
+**be sure to add the new library to the input file on your next run, and watch the display of the graph on Cantera improve :)**
 
 **best of luck!**
 
