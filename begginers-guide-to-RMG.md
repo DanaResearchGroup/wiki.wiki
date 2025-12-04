@@ -17,9 +17,11 @@ the aim in contributing to RMG is to help it become a more reliable tool for kin
 
 we will begin by entering "files" and searching for the relevant zeus folder:
 
-<img width="1068" height="405" alt="image" src="https://github.com/user-attachments/assets/6b188ff9-bc16-493b-a425-d04d2dd3251f" />
+<img width="563" height="551" alt="image" src="https://github.com/user-attachments/assets/589c915c-73ee-4a46-94c3-23a2921ba7d2" />
 
 now enter "runs" and then the file labled "RMG"
+
+<img width="1068" height="405" alt="image" src="https://github.com/user-attachments/assets/6b188ff9-bc16-493b-a425-d04d2dd3251f" />
 
 the folders presented next are regarding the different molecules being researched. Choose 
 the molecule you’re interested to run on. 
