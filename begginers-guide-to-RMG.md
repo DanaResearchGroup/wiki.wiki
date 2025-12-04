@@ -27,12 +27,12 @@ the molecule you’re interested to run on.
 
 Next, a display of all the different runs will appear. 
 
-<img width="963" height="470" alt="image" src="https://github.com/user-attachments/assets/690a07c7-3d66-41f9-acb0-38a0564f911a" />
+<img width="842" height="432" alt="image" src="https://github.com/user-attachments/assets/8ba927d7-3b29-46ce-b18b-d016b53c8991" />
 
 for the sake of the new run we will open a blank folder and name it indicitivley. The new folder must contain an input file and a submit file. those are the only two required, and it's best to leave the folder with only them. "Input" contains all the information required for RMG to understand how to operate. "submit" is crucial in order to close the command. The submit file must 
 introduce the file by name, so it's best to take the usual submit format and only change the file name within it.
 
-<img width="1077" height="457" alt="image" src="https://github.com/user-attachments/assets/604814af-6906-49b9-bec3-b15b289f29f7" />
+<img width="401" height="143" alt="image" src="https://github.com/user-attachments/assets/6ba03874-b564-4a1b-8b63-d525bd123e5c" />
 
 submit file display: 
 <img width="1112" height="518" alt="image" src="https://github.com/user-attachments/assets/6ff31e5b-b417-4333-b7c9-c992bb4d871e" />
