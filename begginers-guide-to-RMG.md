@@ -214,7 +214,6 @@ the submit file should look like this:
 <img width="671" height="391" alt="image" src="https://github.com/user-attachments/assets/2e3bfd1a-1ec9-4c5e-8aa1-664708fbe1d9" />
 
 and in text:
-
 -----------------------------------------------------------------------------
 
 #!/bin/bash
