@@ -266,5 +266,4 @@ it's recommended to copy it to
 
 /home/peleg_liza/Code/RMG-database/input/thermo/libraries
 
-/home/peleg_liza/Code/RMG-database/input/kinetics/libraries
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
