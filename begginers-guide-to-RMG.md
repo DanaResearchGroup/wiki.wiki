@@ -138,6 +138,23 @@ and if you scrole down - you will find all the reactions of the run, displayed n
 
 the right most coloumn contains the library used to calculate that specific reaction. now the real work begins -
 we must find the most impactful reactions, and search for them in the HTML file. then we must check the library used to calculate them. when we find reactions calculated be "weak" libraries, or by an RMG estimation (H_abstraction or R_recombination) those are the reactions we shall target when creating new and more accurate libraries.
+in case of doubt about certain library accuracy, you can always go to the RMG website and enter the "kinetic search" section.
+
+<img width="645" height="575" alt="image" src="https://github.com/user-attachments/assets/7decb982-6e0a-420d-8c7e-1d473c7fcd30" />
+
+simply type in the smiles of every reactant and product and press search.
+you will recieve data on how RMG calculates that specific reaction and you can judge whether or not it is accurate enough.
+
+<img width="1422" height="106" alt="image" src="https://github.com/user-attachments/assets/4b8ab8bd-4b32-4c4e-aaf2-69fc6f803262" />
+<img width="1032" height="910" alt="image" src="https://github.com/user-attachments/assets/5325d991-3844-4146-9d5f-237a1ecd5ea2" />
+
+if you are unsure of the smiles of a certain molecule, you can always simply click on it in the HTML file, and the RMG website will open right up with all the details.
+for example - if we want to discover the smiles of :
+<img width="1080" height="96" alt="image" src="https://github.com/user-attachments/assets/4e9d356b-89af-4ffe-b4ae-08af6e8cee49" />
+
+one click will give us:
+<img width="742" height="732" alt="image" src="https://github.com/user-attachments/assets/1473c749-2c51-41d2-8bf8-57db289e43a3" />
+
 
 5) creating a new library using ARC:
 
