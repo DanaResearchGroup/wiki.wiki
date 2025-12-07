@@ -203,6 +203,7 @@ for example - if we want to discover the smiles of :
 <img width="1080" height="96" alt="image" src="https://github.com/user-attachments/assets/4e9d356b-89af-4ffe-b4ae-08af6e8cee49" />
 
 one click will give us:
+
 <img width="742" height="732" alt="image" src="https://github.com/user-attachments/assets/1473c749-2c51-41d2-8bf8-57db289e43a3" />
 
 
