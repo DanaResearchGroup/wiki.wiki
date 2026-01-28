@@ -18,7 +18,7 @@
 - Servers
   - [[Atlas|Atlas]]
   - [[Zeus|Zeus]]
-    - [[RMG (3.7) Installation|Zeus:-RMG-(3.7)-Installation]]
+    - [[RMG (3.7) Installation|Zeus:-RMG-(3.7)-Installation] - deprecated]
     - [[RMG (3.9) Installation|Zeus:-RMG-(3.9)-Installation]]
   - [[Azure|Azure]]
 - [[Remote Access to Group Computers]]
