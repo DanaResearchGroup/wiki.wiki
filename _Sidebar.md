@@ -35,7 +35,7 @@
 - [[Installing OneDrive and MS Office365 on Linux|Installing OneDrive and Microsoft Office365 on Linux]]
 - [[Resources|resources]]
 - [[Random tips|tips]]
-- [Update Linux Time|Update-Linux-&-HW-Time]]
+- [[Update Linux Time|Update-Linux-&-HW-Time]]
 ***
 ### Theory
 - [[Quantum Mechanics|QM]]
