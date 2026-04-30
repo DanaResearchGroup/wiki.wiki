@@ -15,7 +15,7 @@ Here you can find the TailScale downloads for the installer: https://tailscale.c
 Download the software for your selected OS.
 
 > [!IMPORTANT]
-> You must donwload this application on all devices you intend to use RustDesk on
+> You must download this application on all devices you intend to use RustDesk on
 
 On Windows, you will have an icon in your taskbar that when right clicked will show something like this:
 ![Imgur](https://imgur.com/x1U57we.png)
