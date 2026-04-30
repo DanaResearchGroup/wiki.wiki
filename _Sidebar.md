@@ -22,6 +22,7 @@
     - [[RMG (3.9) Installation|Zeus:-RMG-(3.9)-Installation]]
   - [[Azure|Azure]]
 - [[Remote Access to Group Computers]]
+  - [[Rustdesk & Tailscale|Rustdesk-&-Tailscale]]
 - Software
   - [[Software Engineering|software-engineering]]
   - [[Routine software management|Routine-Software-Management]]
