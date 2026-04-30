@@ -87,7 +87,7 @@ Please ensure you have Rustdesk on both PCs (like we do with Anydesk/Teamviewer)
 
 Now that you have that all set up, on the host PC, the one you are connecting from, you will put in the IP address of the other PC, concatenated with `:PORT_NUMBER`
 
-So for example, if my IP was `100.34.34.34` and my port was `21115` then in the Home section of the Rustdesk GUI, you would enter in `100.34.34.34:21118` and then press Connect. Viola! You should be in.
+So for example, if my IP was `102.124.55.96` and my port was `21115` then in the Home section of the Rustdesk GUI, you would enter in `102.124.55.96:21115` and then press Connect. Viola! You should be in.
 
 ![Imgur](https://imgur.com/2XLt40A.png)
 
