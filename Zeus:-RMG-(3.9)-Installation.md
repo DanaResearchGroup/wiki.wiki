@@ -190,30 +190,20 @@ export LD_PRELOAD=/home/<USERNAME>/bin/lib/libz.so.1.2.9:$LD_PRELOAD
 
 This is the most precarious part of the RMG installation.
 
-In your command-line shell, do the following (You MUST be in the `RMG-Py` folder)
+You will need to download this file, and put it in the `RMG-Py` folder on Zeus
+
+[rms_install.sh](https://github.com/user-attachments/files/27603352/rms_install.sh)
+
+Then, type and enter in your terminal
 
 ```bash
-cp -a install_rms.sh install_rms.sh.bak
-line=$(grep -nF 'RMS install error - continuing anyway' install_rms.sh | head -n1 | cut -d: -f1)
-echo $line
-
-sed -i "${line}i\\
-\\
-# Ensure Julia uses conda's libstdc++\\
-JDIR=\"\$(julia -e 'println(joinpath(Sys.BINDIR,\"..\",\"lib\",\"julia\"))')\"\\
-[ -f \"\$JDIR/libstdc++.so.6.bak\" ] || mv \"\$JDIR/libstdc++.so.6\" \"\$JDIR/libstdc++.so.6.bak\" 2>/dev/null || true\\
-ln -sf \"\$CONDA_PREFIX/lib/libstdc++.so.6\" \"\$JDIR/libstdc++.so.6\" || cp -L \"\$CONDA_PREFIX/lib/libstdc++.so.6\" \"\$JDIR/libstdc++.so.6\"\\
-\\
-" install_rms.sh
-```
-
-```bash
-bash install_rms.sh
+bash rms_install.sh
 ```
 
 If all goes accordingly, then you have completed the installation. Congratulations!
 
 ## Example Runs
+
 
 You may want to test your RMG installation.
 
