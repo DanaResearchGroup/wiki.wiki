@@ -176,11 +176,13 @@ cd
 wget https://github.com/madler/zlib/archive/refs/tags/v1.2.9.tar.gz
 tar -zxvf v1.2.9.tar.gz
 cd zlib-1.2.9
-./configure --prefix=/home/<USERNAME>/bin/
-make -j$(nproc)
+
+./configure --prefix="$HOME/bin"
+make -j"$(nproc)"
 make install
-export LD_LIBRARY_PATH=/home/<USERNAME>/bin/lib:$LD_LIBRARY_PATH
-export LD_PRELOAD=/home/<USERNAME>/bin/lib/libz.so.1.2.9:$LD_PRELOAD
+
+export LD_LIBRARY_PATH="$HOME/bin/lib:$LD_LIBRARY_PATH"
+export LD_PRELOAD="$HOME/bin/lib/libz.so.1.2.9${LD_PRELOAD:+:$LD_PRELOAD}"
 ```
 
 ## Install Julia and Link to Python
