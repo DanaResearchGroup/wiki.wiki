@@ -28,7 +28,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 - Physics and Chemistry of Combustion and Processes in Extreme Environments, http://comphyschem.ssau.ru/en/
 - The International Conference on Analytical and Applied Pyrolysis
 - American Conference on Theoretical Chemistry
-- International Symposium on Chemical Reaction Engineering (ISCRE). ISCRE is the main reactions conference dominated by Chemical Engineers, www.iscre.co.in
+- International Symposium on Chemical Reaction Engineering (ISCRE). ISCRE is the main reactions conference dominated by Chemical Engineers, [iscre.org](https://www.iscre.org/)
 - International Conference on Sustainable Energy and Catalysis (ICSEC), https://engineering.utm.my/chemicalenergy/icsec2021/
 - International Congresses in Quantum Chemistry, take place once every three years, https://icqc2021.org/
 - International Conference “Fuel Science: From Production to Propulsion”, https://www.fuelcenter.rwth-aachen.de/cms/Fuelcenter/Austausch/Internationale-Konferenz/~jzawj/9-Internationale-Konferenz/lidx/1/
