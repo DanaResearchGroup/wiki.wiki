@@ -7,6 +7,7 @@
 - <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=60455079-4d2a-4957-8ae1-ad4a00d0dab9">level of theory</a> - basic information on HF and DFT theories.
 - <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=283a85c8-a881-4e05-93e6-ae74009d38aa">How to create a new GitHub repository</a>
 - <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a58513fa-6389-46b3-9343-ae8900839b6f">Git advance workshop</a>
+- <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=70ac3efc-0b80-433a-95e7-afcc00a79ddb">OOP, ABC, and Design Patterns</a>
 
 # Technical sessions:
 - <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=3s">Version control using Git and GitHub</a>
